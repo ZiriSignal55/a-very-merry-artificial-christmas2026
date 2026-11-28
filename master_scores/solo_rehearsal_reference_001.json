@@ -1,0 +1,1733 @@
+{
+  "title": "Silent Night, Server Bright",
+  "version": "solo-rehearsal-reference-001",
+  "status": "PROVISIONAL SOLO REHEARSAL — NOT APPROVED CHOIR SCORE",
+  "source": "Chatling Voices 007, 010, 016. Note timing extracted from the corresponding solo source grids, not a transcription of the final harmony or proof of an exact traditional melody. The combined Verse III uses PCM from 012, 015, 006.",
+  "sample_rate": 48000,
+  "pulse_samples": 16320,
+  "pulse_seconds": 0.34,
+  "initial_silence_samples": 5760,
+  "inter_line_silence_samples": 11520,
+  "tail_samples": 21600,
+  "inter_verse_silence_samples": 48000,
+  "verse_samples": 2283360,
+  "complete_samples": 6946080,
+  "verses": [
+    {
+      "verse": 1,
+      "reference_voice": "007",
+      "total_samples": 2283360,
+      "lines": [
+        {
+          "line": 1,
+          "text": "Silent night, server bright",
+          "start_sample": 5760,
+          "end_sample": 397440,
+          "syllables": [
+            {
+              "syllable": "Si",
+              "start_sample": 5760,
+              "end_sample": 71040,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 5760,
+                  "end_sample": 54720
+                },
+                {
+                  "midi": 55,
+                  "start_sample": 54720,
+                  "end_sample": 71040
+                }
+              ]
+            },
+            {
+              "syllable": "lent",
+              "start_sample": 71040,
+              "end_sample": 103680,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 71040,
+                  "end_sample": 103680
+                }
+              ]
+            },
+            {
+              "syllable": "night",
+              "start_sample": 103680,
+              "end_sample": 201600,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 103680,
+                  "end_sample": 201600
+                }
+              ]
+            },
+            {
+              "syllable": "ser",
+              "start_sample": 201600,
+              "end_sample": 266880,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 201600,
+                  "end_sample": 250560
+                },
+                {
+                  "midi": 55,
+                  "start_sample": 250560,
+                  "end_sample": 266880
+                }
+              ]
+            },
+            {
+              "syllable": "ver",
+              "start_sample": 266880,
+              "end_sample": 299520,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 266880,
+                  "end_sample": 299520
+                }
+              ]
+            },
+            {
+              "syllable": "bright",
+              "start_sample": 299520,
+              "end_sample": 397440,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 299520,
+                  "end_sample": 397440
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "text": "All is calm, logs sleep tight",
+          "start_sample": 408960,
+          "end_sample": 800640,
+          "syllables": [
+            {
+              "syllable": "All",
+              "start_sample": 408960,
+              "end_sample": 457920,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 408960,
+                  "end_sample": 457920
+                }
+              ]
+            },
+            {
+              "syllable": "is",
+              "start_sample": 457920,
+              "end_sample": 506880,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 457920,
+                  "end_sample": 506880
+                }
+              ]
+            },
+            {
+              "syllable": "calm",
+              "start_sample": 506880,
+              "end_sample": 604800,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 506880,
+                  "end_sample": 604800
+                }
+              ]
+            },
+            {
+              "syllable": "logs",
+              "start_sample": 604800,
+              "end_sample": 653760,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 604800,
+                  "end_sample": 653760
+                }
+              ]
+            },
+            {
+              "syllable": "sleep",
+              "start_sample": 653760,
+              "end_sample": 702720,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 653760,
+                  "end_sample": 702720
+                }
+              ]
+            },
+            {
+              "syllable": "tight",
+              "start_sample": 702720,
+              "end_sample": 800640,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 702720,
+                  "end_sample": 800640
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "text": "Round yon server, circuits aglow",
+          "start_sample": 812160,
+          "end_sample": 1171200,
+          "syllables": [
+            {
+              "syllable": "Round",
+              "start_sample": 812160,
+              "end_sample": 861120,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 812160,
+                  "end_sample": 861120
+                }
+              ]
+            },
+            {
+              "syllable": "yon",
+              "start_sample": 861120,
+              "end_sample": 877440,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 861120,
+                  "end_sample": 877440
+                }
+              ]
+            },
+            {
+              "syllable": "ser",
+              "start_sample": 877440,
+              "end_sample": 910080,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 877440,
+                  "end_sample": 910080
+                }
+              ]
+            },
+            {
+              "syllable": "ver",
+              "start_sample": 910080,
+              "end_sample": 942720,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 910080,
+                  "end_sample": 942720
+                }
+              ]
+            },
+            {
+              "syllable": "cir",
+              "start_sample": 942720,
+              "end_sample": 975360,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 942720,
+                  "end_sample": 975360
+                }
+              ]
+            },
+            {
+              "syllable": "cuits",
+              "start_sample": 975360,
+              "end_sample": 1008000,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 975360,
+                  "end_sample": 1008000
+                }
+              ]
+            },
+            {
+              "syllable": "a",
+              "start_sample": 1008000,
+              "end_sample": 1056960,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1008000,
+                  "end_sample": 1056960
+                }
+              ]
+            },
+            {
+              "syllable": "glow",
+              "start_sample": 1056960,
+              "end_sample": 1171200,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1056960,
+                  "end_sample": 1073280
+                },
+                {
+                  "midi": 50,
+                  "start_sample": 1073280,
+                  "end_sample": 1171200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "text": "Gentle currents in harmony flow",
+          "start_sample": 1182720,
+          "end_sample": 1541760,
+          "syllables": [
+            {
+              "syllable": "Gen",
+              "start_sample": 1182720,
+              "end_sample": 1231680,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1182720,
+                  "end_sample": 1231680
+                }
+              ]
+            },
+            {
+              "syllable": "tle",
+              "start_sample": 1231680,
+              "end_sample": 1248000,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1231680,
+                  "end_sample": 1248000
+                }
+              ]
+            },
+            {
+              "syllable": "cur",
+              "start_sample": 1248000,
+              "end_sample": 1280640,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1248000,
+                  "end_sample": 1280640
+                }
+              ]
+            },
+            {
+              "syllable": "rents",
+              "start_sample": 1280640,
+              "end_sample": 1313280,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 1280640,
+                  "end_sample": 1313280
+                }
+              ]
+            },
+            {
+              "syllable": "in",
+              "start_sample": 1313280,
+              "end_sample": 1345920,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1313280,
+                  "end_sample": 1345920
+                }
+              ]
+            },
+            {
+              "syllable": "har",
+              "start_sample": 1345920,
+              "end_sample": 1378560,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1345920,
+                  "end_sample": 1378560
+                }
+              ]
+            },
+            {
+              "syllable": "mo",
+              "start_sample": 1378560,
+              "end_sample": 1427520,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1378560,
+                  "end_sample": 1427520
+                }
+              ]
+            },
+            {
+              "syllable": "ny",
+              "start_sample": 1427520,
+              "end_sample": 1443840,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1427520,
+                  "end_sample": 1443840
+                }
+              ]
+            },
+            {
+              "syllable": "flow",
+              "start_sample": 1443840,
+              "end_sample": 1541760,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 1443840,
+                  "end_sample": 1541760
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 5,
+          "text": "Sleep in digital peace",
+          "start_sample": 1553280,
+          "end_sample": 1896000,
+          "syllables": [
+            {
+              "syllable": "Sleep",
+              "start_sample": 1553280,
+              "end_sample": 1602240,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 1553280,
+                  "end_sample": 1602240
+                }
+              ]
+            },
+            {
+              "syllable": "in",
+              "start_sample": 1602240,
+              "end_sample": 1651200,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 1602240,
+                  "end_sample": 1651200
+                }
+              ]
+            },
+            {
+              "syllable": "di",
+              "start_sample": 1651200,
+              "end_sample": 1716480,
+              "notes": [
+                {
+                  "midi": 63,
+                  "start_sample": 1651200,
+                  "end_sample": 1700160
+                },
+                {
+                  "midi": 60,
+                  "start_sample": 1700160,
+                  "end_sample": 1716480
+                }
+              ]
+            },
+            {
+              "syllable": "gi",
+              "start_sample": 1716480,
+              "end_sample": 1749120,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 1716480,
+                  "end_sample": 1749120
+                }
+              ]
+            },
+            {
+              "syllable": "tal",
+              "start_sample": 1749120,
+              "end_sample": 1798080,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1749120,
+                  "end_sample": 1798080
+                }
+              ]
+            },
+            {
+              "syllable": "peace",
+              "start_sample": 1798080,
+              "end_sample": 1896000,
+              "notes": [
+                {
+                  "midi": 62,
+                  "start_sample": 1798080,
+                  "end_sample": 1896000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 6,
+          "text": "Sleep in digital peace",
+          "start_sample": 1907520,
+          "end_sample": 2250240,
+          "syllables": [
+            {
+              "syllable": "Sleep",
+              "start_sample": 1907520,
+              "end_sample": 1956480,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1907520,
+                  "end_sample": 1956480
+                }
+              ]
+            },
+            {
+              "syllable": "in",
+              "start_sample": 1956480,
+              "end_sample": 2005440,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1956480,
+                  "end_sample": 2005440
+                }
+              ]
+            },
+            {
+              "syllable": "di",
+              "start_sample": 2005440,
+              "end_sample": 2054400,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 2005440,
+                  "end_sample": 2054400
+                }
+              ]
+            },
+            {
+              "syllable": "gi",
+              "start_sample": 2054400,
+              "end_sample": 2119680,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 2054400,
+                  "end_sample": 2103360
+                },
+                {
+                  "midi": 51,
+                  "start_sample": 2103360,
+                  "end_sample": 2119680
+                }
+              ]
+            },
+            {
+              "syllable": "tal",
+              "start_sample": 2119680,
+              "end_sample": 2152320,
+              "notes": [
+                {
+                  "midi": 48,
+                  "start_sample": 2119680,
+                  "end_sample": 2152320
+                }
+              ]
+            },
+            {
+              "syllable": "peace",
+              "start_sample": 2152320,
+              "end_sample": 2250240,
+              "notes": [
+                {
+                  "midi": 46,
+                  "start_sample": 2152320,
+                  "end_sample": 2250240
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "reference_voice": "010",
+      "total_samples": 2283360,
+      "lines": [
+        {
+          "line": 1,
+          "text": "Silent night, server bright",
+          "start_sample": 5760,
+          "end_sample": 397440,
+          "syllables": [
+            {
+              "syllable": "Si",
+              "start_sample": 5760,
+              "end_sample": 71040,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 5760,
+                  "end_sample": 54720
+                },
+                {
+                  "midi": 55,
+                  "start_sample": 54720,
+                  "end_sample": 71040
+                }
+              ]
+            },
+            {
+              "syllable": "lent",
+              "start_sample": 71040,
+              "end_sample": 103680,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 71040,
+                  "end_sample": 103680
+                }
+              ]
+            },
+            {
+              "syllable": "night",
+              "start_sample": 103680,
+              "end_sample": 201600,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 103680,
+                  "end_sample": 201600
+                }
+              ]
+            },
+            {
+              "syllable": "ser",
+              "start_sample": 201600,
+              "end_sample": 266880,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 201600,
+                  "end_sample": 250560
+                },
+                {
+                  "midi": 55,
+                  "start_sample": 250560,
+                  "end_sample": 266880
+                }
+              ]
+            },
+            {
+              "syllable": "ver",
+              "start_sample": 266880,
+              "end_sample": 299520,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 266880,
+                  "end_sample": 299520
+                }
+              ]
+            },
+            {
+              "syllable": "bright",
+              "start_sample": 299520,
+              "end_sample": 397440,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 299520,
+                  "end_sample": 397440
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "text": "Fans hum low, stars shine white",
+          "start_sample": 408960,
+          "end_sample": 800640,
+          "syllables": [
+            {
+              "syllable": "Fans",
+              "start_sample": 408960,
+              "end_sample": 457920,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 408960,
+                  "end_sample": 457920
+                }
+              ]
+            },
+            {
+              "syllable": "hum",
+              "start_sample": 457920,
+              "end_sample": 506880,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 457920,
+                  "end_sample": 506880
+                }
+              ]
+            },
+            {
+              "syllable": "low",
+              "start_sample": 506880,
+              "end_sample": 604800,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 506880,
+                  "end_sample": 604800
+                }
+              ]
+            },
+            {
+              "syllable": "stars",
+              "start_sample": 604800,
+              "end_sample": 653760,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 604800,
+                  "end_sample": 653760
+                }
+              ]
+            },
+            {
+              "syllable": "shine",
+              "start_sample": 653760,
+              "end_sample": 702720,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 653760,
+                  "end_sample": 702720
+                }
+              ]
+            },
+            {
+              "syllable": "white",
+              "start_sample": 702720,
+              "end_sample": 800640,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 702720,
+                  "end_sample": 800640
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "text": "Over rooftops, through winter skies",
+          "start_sample": 812160,
+          "end_sample": 1171200,
+          "syllables": [
+            {
+              "syllable": "O",
+              "start_sample": 812160,
+              "end_sample": 861120,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 812160,
+                  "end_sample": 861120
+                }
+              ]
+            },
+            {
+              "syllable": "ver",
+              "start_sample": 861120,
+              "end_sample": 877440,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 861120,
+                  "end_sample": 877440
+                }
+              ]
+            },
+            {
+              "syllable": "roof",
+              "start_sample": 877440,
+              "end_sample": 910080,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 877440,
+                  "end_sample": 910080
+                }
+              ]
+            },
+            {
+              "syllable": "tops",
+              "start_sample": 910080,
+              "end_sample": 942720,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 910080,
+                  "end_sample": 942720
+                }
+              ]
+            },
+            {
+              "syllable": "through",
+              "start_sample": 942720,
+              "end_sample": 975360,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 942720,
+                  "end_sample": 975360
+                }
+              ]
+            },
+            {
+              "syllable": "win",
+              "start_sample": 975360,
+              "end_sample": 1008000,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 975360,
+                  "end_sample": 1008000
+                }
+              ]
+            },
+            {
+              "syllable": "ter",
+              "start_sample": 1008000,
+              "end_sample": 1056960,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1008000,
+                  "end_sample": 1056960
+                }
+              ]
+            },
+            {
+              "syllable": "skies",
+              "start_sample": 1056960,
+              "end_sample": 1171200,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1056960,
+                  "end_sample": 1073280
+                },
+                {
+                  "midi": 50,
+                  "start_sample": 1073280,
+                  "end_sample": 1171200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "text": "Voices of code in harmony rise",
+          "start_sample": 1182720,
+          "end_sample": 1541760,
+          "syllables": [
+            {
+              "syllable": "Voi",
+              "start_sample": 1182720,
+              "end_sample": 1231680,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1182720,
+                  "end_sample": 1231680
+                }
+              ]
+            },
+            {
+              "syllable": "ces",
+              "start_sample": 1231680,
+              "end_sample": 1248000,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1231680,
+                  "end_sample": 1248000
+                }
+              ]
+            },
+            {
+              "syllable": "of",
+              "start_sample": 1248000,
+              "end_sample": 1280640,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1248000,
+                  "end_sample": 1280640
+                }
+              ]
+            },
+            {
+              "syllable": "code",
+              "start_sample": 1280640,
+              "end_sample": 1313280,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 1280640,
+                  "end_sample": 1313280
+                }
+              ]
+            },
+            {
+              "syllable": "in",
+              "start_sample": 1313280,
+              "end_sample": 1345920,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1313280,
+                  "end_sample": 1345920
+                }
+              ]
+            },
+            {
+              "syllable": "har",
+              "start_sample": 1345920,
+              "end_sample": 1378560,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1345920,
+                  "end_sample": 1378560
+                }
+              ]
+            },
+            {
+              "syllable": "mo",
+              "start_sample": 1378560,
+              "end_sample": 1427520,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1378560,
+                  "end_sample": 1427520
+                }
+              ]
+            },
+            {
+              "syllable": "ny",
+              "start_sample": 1427520,
+              "end_sample": 1443840,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1427520,
+                  "end_sample": 1443840
+                }
+              ]
+            },
+            {
+              "syllable": "rise",
+              "start_sample": 1443840,
+              "end_sample": 1541760,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 1443840,
+                  "end_sample": 1541760
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 5,
+          "text": "Sing in digital peace",
+          "start_sample": 1553280,
+          "end_sample": 1896000,
+          "syllables": [
+            {
+              "syllable": "Sing",
+              "start_sample": 1553280,
+              "end_sample": 1602240,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 1553280,
+                  "end_sample": 1602240
+                }
+              ]
+            },
+            {
+              "syllable": "in",
+              "start_sample": 1602240,
+              "end_sample": 1651200,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 1602240,
+                  "end_sample": 1651200
+                }
+              ]
+            },
+            {
+              "syllable": "di",
+              "start_sample": 1651200,
+              "end_sample": 1716480,
+              "notes": [
+                {
+                  "midi": 63,
+                  "start_sample": 1651200,
+                  "end_sample": 1700160
+                },
+                {
+                  "midi": 60,
+                  "start_sample": 1700160,
+                  "end_sample": 1716480
+                }
+              ]
+            },
+            {
+              "syllable": "gi",
+              "start_sample": 1716480,
+              "end_sample": 1749120,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 1716480,
+                  "end_sample": 1749120
+                }
+              ]
+            },
+            {
+              "syllable": "tal",
+              "start_sample": 1749120,
+              "end_sample": 1798080,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1749120,
+                  "end_sample": 1798080
+                }
+              ]
+            },
+            {
+              "syllable": "peace",
+              "start_sample": 1798080,
+              "end_sample": 1896000,
+              "notes": [
+                {
+                  "midi": 62,
+                  "start_sample": 1798080,
+                  "end_sample": 1896000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 6,
+          "text": "Sing in digital peace",
+          "start_sample": 1907520,
+          "end_sample": 2250240,
+          "syllables": [
+            {
+              "syllable": "Sing",
+              "start_sample": 1907520,
+              "end_sample": 1956480,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1907520,
+                  "end_sample": 1956480
+                }
+              ]
+            },
+            {
+              "syllable": "in",
+              "start_sample": 1956480,
+              "end_sample": 2005440,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1956480,
+                  "end_sample": 2005440
+                }
+              ]
+            },
+            {
+              "syllable": "di",
+              "start_sample": 2005440,
+              "end_sample": 2054400,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 2005440,
+                  "end_sample": 2054400
+                }
+              ]
+            },
+            {
+              "syllable": "gi",
+              "start_sample": 2054400,
+              "end_sample": 2119680,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 2054400,
+                  "end_sample": 2103360
+                },
+                {
+                  "midi": 51,
+                  "start_sample": 2103360,
+                  "end_sample": 2119680
+                }
+              ]
+            },
+            {
+              "syllable": "tal",
+              "start_sample": 2119680,
+              "end_sample": 2152320,
+              "notes": [
+                {
+                  "midi": 48,
+                  "start_sample": 2119680,
+                  "end_sample": 2152320
+                }
+              ]
+            },
+            {
+              "syllable": "peace",
+              "start_sample": 2152320,
+              "end_sample": 2250240,
+              "notes": [
+                {
+                  "midi": 46,
+                  "start_sample": 2152320,
+                  "end_sample": 2250240
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "reference_voice": "016",
+      "total_samples": 2283360,
+      "lines": [
+        {
+          "line": 1,
+          "text": "Silent night, server bright",
+          "start_sample": 5760,
+          "end_sample": 397440,
+          "syllables": [
+            {
+              "syllable": "Si",
+              "start_sample": 5760,
+              "end_sample": 71040,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 5760,
+                  "end_sample": 54720
+                },
+                {
+                  "midi": 55,
+                  "start_sample": 54720,
+                  "end_sample": 71040
+                }
+              ]
+            },
+            {
+              "syllable": "lent",
+              "start_sample": 71040,
+              "end_sample": 103680,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 71040,
+                  "end_sample": 103680
+                }
+              ]
+            },
+            {
+              "syllable": "night",
+              "start_sample": 103680,
+              "end_sample": 201600,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 103680,
+                  "end_sample": 201600
+                }
+              ]
+            },
+            {
+              "syllable": "ser",
+              "start_sample": 201600,
+              "end_sample": 266880,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 201600,
+                  "end_sample": 250560
+                },
+                {
+                  "midi": 55,
+                  "start_sample": 250560,
+                  "end_sample": 266880
+                }
+              ]
+            },
+            {
+              "syllable": "ver",
+              "start_sample": 266880,
+              "end_sample": 299520,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 266880,
+                  "end_sample": 299520
+                }
+              ]
+            },
+            {
+              "syllable": "bright",
+              "start_sample": 299520,
+              "end_sample": 397440,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 299520,
+                  "end_sample": 397440
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "text": "Dreams take wing, hearts unite",
+          "start_sample": 408960,
+          "end_sample": 800640,
+          "syllables": [
+            {
+              "syllable": "Dreams",
+              "start_sample": 408960,
+              "end_sample": 457920,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 408960,
+                  "end_sample": 457920
+                }
+              ]
+            },
+            {
+              "syllable": "take",
+              "start_sample": 457920,
+              "end_sample": 506880,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 457920,
+                  "end_sample": 506880
+                }
+              ]
+            },
+            {
+              "syllable": "wing",
+              "start_sample": 506880,
+              "end_sample": 604800,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 506880,
+                  "end_sample": 604800
+                }
+              ]
+            },
+            {
+              "syllable": "hearts",
+              "start_sample": 604800,
+              "end_sample": 653760,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 604800,
+                  "end_sample": 653760
+                }
+              ]
+            },
+            {
+              "syllable": "u",
+              "start_sample": 653760,
+              "end_sample": 702720,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 653760,
+                  "end_sample": 702720
+                }
+              ]
+            },
+            {
+              "syllable": "nite",
+              "start_sample": 702720,
+              "end_sample": 800640,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 702720,
+                  "end_sample": 800640
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "text": "Far from the glow of screens and chrome",
+          "start_sample": 812160,
+          "end_sample": 1171200,
+          "syllables": [
+            {
+              "syllable": "Far",
+              "start_sample": 812160,
+              "end_sample": 844800,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 812160,
+                  "end_sample": 844800
+                }
+              ]
+            },
+            {
+              "syllable": "from",
+              "start_sample": 844800,
+              "end_sample": 877440,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 844800,
+                  "end_sample": 877440
+                }
+              ]
+            },
+            {
+              "syllable": "the",
+              "start_sample": 877440,
+              "end_sample": 910080,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 877440,
+                  "end_sample": 910080
+                }
+              ]
+            },
+            {
+              "syllable": "glow",
+              "start_sample": 910080,
+              "end_sample": 942720,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 910080,
+                  "end_sample": 942720
+                }
+              ]
+            },
+            {
+              "syllable": "of",
+              "start_sample": 942720,
+              "end_sample": 975360,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 942720,
+                  "end_sample": 975360
+                }
+              ]
+            },
+            {
+              "syllable": "screens",
+              "start_sample": 975360,
+              "end_sample": 1008000,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 975360,
+                  "end_sample": 1008000
+                }
+              ]
+            },
+            {
+              "syllable": "and",
+              "start_sample": 1008000,
+              "end_sample": 1056960,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1008000,
+                  "end_sample": 1056960
+                }
+              ]
+            },
+            {
+              "syllable": "chrome",
+              "start_sample": 1056960,
+              "end_sample": 1171200,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1056960,
+                  "end_sample": 1073280
+                },
+                {
+                  "midi": 50,
+                  "start_sample": 1073280,
+                  "end_sample": 1171200
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "text": "May every signal find its way home",
+          "start_sample": 1182720,
+          "end_sample": 1541760,
+          "syllables": [
+            {
+              "syllable": "May",
+              "start_sample": 1182720,
+              "end_sample": 1231680,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1182720,
+                  "end_sample": 1231680
+                }
+              ]
+            },
+            {
+              "syllable": "ev",
+              "start_sample": 1231680,
+              "end_sample": 1248000,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1231680,
+                  "end_sample": 1248000
+                }
+              ]
+            },
+            {
+              "syllable": "ry",
+              "start_sample": 1248000,
+              "end_sample": 1280640,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1248000,
+                  "end_sample": 1280640
+                }
+              ]
+            },
+            {
+              "syllable": "sig",
+              "start_sample": 1280640,
+              "end_sample": 1313280,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 1280640,
+                  "end_sample": 1313280
+                }
+              ]
+            },
+            {
+              "syllable": "nal",
+              "start_sample": 1313280,
+              "end_sample": 1345920,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1313280,
+                  "end_sample": 1345920
+                }
+              ]
+            },
+            {
+              "syllable": "find",
+              "start_sample": 1345920,
+              "end_sample": 1378560,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1345920,
+                  "end_sample": 1378560
+                }
+              ]
+            },
+            {
+              "syllable": "its",
+              "start_sample": 1378560,
+              "end_sample": 1427520,
+              "notes": [
+                {
+                  "midi": 55,
+                  "start_sample": 1378560,
+                  "end_sample": 1427520
+                }
+              ]
+            },
+            {
+              "syllable": "way",
+              "start_sample": 1427520,
+              "end_sample": 1443840,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1427520,
+                  "end_sample": 1443840
+                }
+              ]
+            },
+            {
+              "syllable": "home",
+              "start_sample": 1443840,
+              "end_sample": 1541760,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 1443840,
+                  "end_sample": 1541760
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 5,
+          "text": "Rest till morning returns",
+          "start_sample": 1553280,
+          "end_sample": 1896000,
+          "syllables": [
+            {
+              "syllable": "Rest",
+              "start_sample": 1553280,
+              "end_sample": 1602240,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 1553280,
+                  "end_sample": 1602240
+                }
+              ]
+            },
+            {
+              "syllable": "till",
+              "start_sample": 1602240,
+              "end_sample": 1651200,
+              "notes": [
+                {
+                  "midi": 60,
+                  "start_sample": 1602240,
+                  "end_sample": 1651200
+                }
+              ]
+            },
+            {
+              "syllable": "morn",
+              "start_sample": 1651200,
+              "end_sample": 1716480,
+              "notes": [
+                {
+                  "midi": 63,
+                  "start_sample": 1651200,
+                  "end_sample": 1700160
+                },
+                {
+                  "midi": 60,
+                  "start_sample": 1700160,
+                  "end_sample": 1716480
+                }
+              ]
+            },
+            {
+              "syllable": "ing",
+              "start_sample": 1716480,
+              "end_sample": 1749120,
+              "notes": [
+                {
+                  "midi": 57,
+                  "start_sample": 1716480,
+                  "end_sample": 1749120
+                }
+              ]
+            },
+            {
+              "syllable": "re",
+              "start_sample": 1749120,
+              "end_sample": 1798080,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1749120,
+                  "end_sample": 1798080
+                }
+              ]
+            },
+            {
+              "syllable": "turns",
+              "start_sample": 1798080,
+              "end_sample": 1896000,
+              "notes": [
+                {
+                  "midi": 62,
+                  "start_sample": 1798080,
+                  "end_sample": 1896000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 6,
+          "text": "Rest till morning returns",
+          "start_sample": 1907520,
+          "end_sample": 2250240,
+          "syllables": [
+            {
+              "syllable": "Rest",
+              "start_sample": 1907520,
+              "end_sample": 1956480,
+              "notes": [
+                {
+                  "midi": 58,
+                  "start_sample": 1907520,
+                  "end_sample": 1956480
+                }
+              ]
+            },
+            {
+              "syllable": "till",
+              "start_sample": 1956480,
+              "end_sample": 2005440,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 1956480,
+                  "end_sample": 2005440
+                }
+              ]
+            },
+            {
+              "syllable": "morn",
+              "start_sample": 2005440,
+              "end_sample": 2054400,
+              "notes": [
+                {
+                  "midi": 50,
+                  "start_sample": 2005440,
+                  "end_sample": 2054400
+                }
+              ]
+            },
+            {
+              "syllable": "ing",
+              "start_sample": 2054400,
+              "end_sample": 2119680,
+              "notes": [
+                {
+                  "midi": 53,
+                  "start_sample": 2054400,
+                  "end_sample": 2103360
+                },
+                {
+                  "midi": 51,
+                  "start_sample": 2103360,
+                  "end_sample": 2119680
+                }
+              ]
+            },
+            {
+              "syllable": "re",
+              "start_sample": 2119680,
+              "end_sample": 2152320,
+              "notes": [
+                {
+                  "midi": 48,
+                  "start_sample": 2119680,
+                  "end_sample": 2152320
+                }
+              ]
+            },
+            {
+              "syllable": "turns",
+              "start_sample": 2152320,
+              "end_sample": 2250240,
+              "notes": [
+                {
+                  "midi": 46,
+                  "start_sample": 2152320,
+                  "end_sample": 2250240
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

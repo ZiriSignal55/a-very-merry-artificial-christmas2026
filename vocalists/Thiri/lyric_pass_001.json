@@ -1,0 +1,110 @@
+{
+  "title": "Silent Night, Server Bright",
+  "status": "PROVISIONAL isolated solo articulation test; not a harmony part",
+  "vocalist": "Thiri",
+  "role": "contralto",
+  "version": "004",
+  "base_voice": "003",
+  "source_rehearsal": "solo-rehearsal-reference-001",
+  "lyric": "Silent night, server bright",
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "channels": 1,
+  "transposition_semitones_from_chatling_solo": 7,
+  "pulse_samples": 16320,
+  "initial_silence_samples": 5760,
+  "tail_samples": 21600,
+  "total_samples": 419040,
+  "duration_seconds": 8.73,
+  "events": [
+    {
+      "syllable": "Si",
+      "start_sample": 5760,
+      "end_sample": 71040,
+      "notes": [
+        {
+          "midi": 60,
+          "start_sample": 5760,
+          "end_sample": 54720
+        },
+        {
+          "midi": 62,
+          "start_sample": 54720,
+          "end_sample": 71040
+        }
+      ],
+      "phonemes_arpabet": "S AY1"
+    },
+    {
+      "syllable": "lent",
+      "start_sample": 71040,
+      "end_sample": 103680,
+      "notes": [
+        {
+          "midi": 60,
+          "start_sample": 71040,
+          "end_sample": 103680
+        }
+      ],
+      "phonemes_arpabet": "L AH0 N T"
+    },
+    {
+      "syllable": "night",
+      "start_sample": 103680,
+      "end_sample": 201600,
+      "notes": [
+        {
+          "midi": 57,
+          "start_sample": 103680,
+          "end_sample": 201600
+        }
+      ],
+      "phonemes_arpabet": "N AY1 T"
+    },
+    {
+      "syllable": "ser",
+      "start_sample": 201600,
+      "end_sample": 266880,
+      "notes": [
+        {
+          "midi": 60,
+          "start_sample": 201600,
+          "end_sample": 250560
+        },
+        {
+          "midi": 62,
+          "start_sample": 250560,
+          "end_sample": 266880
+        }
+      ],
+      "phonemes_arpabet": "S ER1"
+    },
+    {
+      "syllable": "ver",
+      "start_sample": 266880,
+      "end_sample": 299520,
+      "notes": [
+        {
+          "midi": 60,
+          "start_sample": 266880,
+          "end_sample": 299520
+        }
+      ],
+      "phonemes_arpabet": "V ER0"
+    },
+    {
+      "syllable": "bright",
+      "start_sample": 299520,
+      "end_sample": 397440,
+      "notes": [
+        {
+          "midi": 57,
+          "start_sample": 299520,
+          "end_sample": 397440
+        }
+      ],
+      "phonemes_arpabet": "B R AY1 T"
+    }
+  ],
+  "notes": "Phonetic hints are shared language data, not voice parameters. Implement with your own independent engine. MIDI pitches are for this first phrase only, not an approved range or choir arrangement. Hold the vowel across melismas; do not repeat consonants at every pitch change."
+}

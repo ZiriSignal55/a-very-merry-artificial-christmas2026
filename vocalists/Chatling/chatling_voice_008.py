@@ -1,0 +1,148 @@
+"""Chatling Voice 008: Verse II only, pronunciation rehearsal.
+Mathematical harmonic/formant singing; no recorded voices or TTS.
+Preserves Voice 005 solo timing and Voice 006 articulation architecture.
+Not a locked choir stem. Requires NumPy and SciPy.
+"""
+from pathlib import Path
+import wave
+import numpy as np
+from scipy.signal import butter, sosfilt
+from scipy.ndimage import gaussian_filter1d
+
+SR = 48000
+A=[[(55,3),(57,1)],[(55,2)],[(52,6)],[(55,3),(57,1)],[(55,2)],[(52,6)]]
+B=[[(62,3)],[(62,3)],[(59,6)],[(60,3)],[(60,3)],[(55,6)]]
+C=[[(57,3)],[(57,1)],[(60,2)],[(59,2)],[(57,2)],[(55,2)],[(57,3)],[(55,1),(52,6)]]
+D=[[(57,3)],[(57,1)],[(60,2)],[(59,2)],[(57,2)],[(55,2)],[(57,3)],[(55,1)],[(52,6)]]
+E=[[(62,3)],[(62,3)],[(65,3),(62,1)],[(59,2)],[(60,3)],[(64,6)]]
+F=[[(60,3)],[(55,3)],[(52,3)],[(55,3),(53,1)],[(50,2)],[(48,6)]]
+GRID=[A,B,C,D,E,F]; BEAT=.34
+
+# Explicit English syllables: onset, vowel, optional offglide, coda.
+LINES = [
+    's ah ih|l uh n t|n ah ih t|s er|v er|b r ah ih t',
+    'f ae n z|h uh m|l oh oo|s t ah r z|sh ah ih n|w ah ih t',
+    'oh oo|v er|r oo f|t ah p s|th r oo|w ih n|t er|s k ah ih z',
+    'v aw ih|s ih z|uh v|k oh oo d|ih n|h ah r|m uh|n ee|r ah ih z',
+    's ih ng|ih n|d ih|j ih|t uh l|p ee s',
+    's ih ng|ih n|d ih|j ih|t uh l|p ee s',
+]
+# Formants, voiced level, breath; main vowels stay close to Voice 003/005.
+PHONES = {
+ 'eh': ((580,1680,2450,3300),1.,.014),
+ 'ih': ((420,1850,2500,3300),1.,.014),
+ 'aw': ((570,900,2400,3200),.98,.014),
+ 'er': ((440,1330,1660,3000),.96,.010),
+ 'r': ((340,1250,1650,3000),.78,.008),
+ 'm': ((250,1050,2200,3100),.54,.003),
+ 'n': ((280,1450,2500,3200),.55,.003),
+ 'ng': ((290,1850,2550,3200),.53,.003),
+ 'l': ((330,1450,2700,3200),.68,.006),
+ 'z': ((400,1600,2400,3200),.31,.003),
+ 's': ((400,1500,2400,3200),0.,0.),
+ 't': ((400,1500,2400,3200),0.,0.)}
+# Extend only the phonemes missing from Voice 006.
+PHONES.update({
+ 'ee':((300,2200,3000,3500),.94,.014), 'uh':((500,1350,2450,3200),.92,.014),
+ 'oh':((450,900,2450,3200),.98,.014), 'oo':((310,840,2250,3100),.89,.012),
+ 'ah':((710,1160,2450,3300),1.,.014), 'ae':((680,1750,2500,3300),1.,.014),
+ 'y':((270,2180,2950,3450),.78,.008), 'v':((400,1400,2400,3200),.37,.006),
+ 'd':((400,1550,2400,3200),.24,.003), 'b':((330,1000,2200,3000),.26,.003),
+ 'g':((400,1450,2200,3000),.24,.003), 'j':((400,1800,2700,3300),.25,.003),
+ 'k':((400,1500,2400,3200),0.,0.), 'p':((400,1500,2400,3200),0.,0.),
+ 'f':((400,1500,2400,3200),0.,0.), 'h':((400,1500,2400,3200),0.,0.)})
+VOWELS=set('eh ih aw er ee uh oh oo ah ae'.split())
+BW=np.array([105,155,250,350]); W=np.array([1,.63,.34,.13])
+DUR={'r':.14,'s':.19,'t':.12,'l':.145,'m':.15,'n':.145,'ng':.17,'z':.18,
+     'v':.14,'y':.12,'b':.12,'d':.12,'g':.12,'k':.13,'p':.12,'f':.15,'h':.11,'j':.15}
+NOISE={'s':(4200,10000,.145),'z':(3500,8500,.080),'t':(2600,9500,.17),
+       'k':(1500,6500,.15),'p':(700,4800,.14),'d':(1800,6500,.095),
+       'b':(700,4000,.075),'g':(1200,4800,.095),'j':(1800,6500,.12),
+       'v':(900,5000,.08),'f':(1600,9000,.10),'h':(650,4500,.07)}
+# New consonants for Verse II; preserve the existing vowel/harmonic model.
+PHONES.update({'sh':((400,1500,2400,3200),0.,0.),
+               'th':((400,1500,2400,3200),0.,0.),
+               'w':((310,850,2250,3100),.74,.006)})
+DUR.update({'sh':.19,'th':.16,'w':.13})
+NOISE.update({'sh':(2300,7500,.14),'th':(1700,7000,.075)})
+STOPS=set('t k p d b g'.split())
+
+def events(line,grid):
+    out=[]
+    for sy,notes in zip(line.split('|'),grid,strict=True):
+        phones=sy.split(); vi=next(i for i,p in enumerate(phones) if p in VOWELS)
+        on=phones[:vi]; v=phones[vi]; tail=phones[vi+1:]
+        for i,(m,b) in enumerate(notes):
+            d=b*BEAT; pre=on if i==0 else []; post=tail if i==len(notes)-1 else []
+            def length(p): return min(.20,d*.19) if p in VOWELS else DUR[p]
+            fixed=sum(length(p) for p in pre+post)
+            scale=min(1.,.53*d/max(fixed,1e-12))
+            out.extend((m-2,p,length(p)*scale) for p in pre)
+            out.append((m-2,v,d-fixed*scale))
+            out.extend((m-2,p,length(p)*scale) for p in post)
+    return out
+
+def render(line,grid,seed):
+    ev=events(line,grid); rng=np.random.default_rng(seed)
+    sizes=np.diff(np.rint(np.r_[0,np.cumsum([e[2] for e in ev])]*SR).astype(int))
+    N=int(sum(sizes)); t=np.arange(N)/SR
+    pitch=np.zeros(N); fc=np.zeros((N,4)); level=np.zeros(N); breath=np.zeros(N)
+    vib=np.zeros(N); noise=np.zeros(N); phr=np.ones(N); nasal=np.zeros(N)
+    cursor=0
+    for (m,p,d),n in zip(ev,sizes):
+        q=np.arange(n)/SR; sl=slice(cursor,cursor+n); pitch[sl]=440*2**((m-69)/12)
+        f,a,b=PHONES[p]; fc[sl]=f; level[sl]=a; breath[sl]=b
+        if p in VOWELS:
+            vib[sl]=.006*np.clip((q-.20)/.25,0,1)
+            phr[sl]=1-.10*np.clip((q-.40)/.85,0,1)
+        if p in {'m','n','ng'}: nasal[sl]=1
+        if p in NOISE:
+            lo,hi,g=NOISE[p]
+            z=sosfilt(butter(3,[lo,hi],fs=SR,btype='bandpass',output='sos'),rng.normal(size=n))
+            z/=np.sqrt(np.mean(z*z))+1e-12
+            if p in STOPS:
+                # Silent closure, short release burst and aspirated decay.
+                onset=.55*d; u=q-onset
+                env=np.where(u>=0,np.exp(-np.maximum(u,0)/.018)*np.minimum(1,np.maximum(u,0)/.002),0)
+                z*=g*env
+            else:
+                z*=g*np.clip(q/.012,0,1)*np.clip((n/SR-q)/.017,0,1)
+            noise[sl]=z
+        cursor+=n
+    idx=np.arange(0,N,48); allidx=np.arange(N)
+    def ctrl(x,s): return gaussian_filter1d(x[idx],s*SR/48,axis=0,mode='nearest')
+    def full(x): return np.interp(allidx,idx,x)
+    f0=full(ctrl(pitch,.012))*(1+full(ctrl(vib,.012))*np.sin(2*np.pi*4.8*t))
+    phase=2*np.pi*np.cumsum(f0)/SR; fcent=ctrl(fc,.006); nas=ctrl(nasal,.006)
+    y=np.zeros(N); power=np.zeros(N)
+    for h in range(1,71):
+        freq=h*f0[idx]; res=np.sum(W*np.exp(-.5*((freq[:,None]-fcent)/BW)**2),axis=1)
+        # Nasal antiresonance improves /m/, /n/ and /ng/ contrast.
+        res*=1-.75*nas*np.exp(-.5*((freq-1000)/450)**2)
+        amp=full((.065+res)/h**1.10*(freq<23500)); y+=amp*np.sin(h*phase+.10*h); power+=amp*amp/2
+    y*=phr*full(ctrl(level,.004))*.21/np.sqrt(power+1e-12)
+    air=sosfilt(butter(2,[850,4700],fs=SR,btype='bandpass',output='sos'),rng.normal(size=N))
+    air/=np.sqrt(np.mean(air*air))+1e-12
+    y+=air*full(ctrl(breath,.005))+noise
+    y*=np.minimum(1,t/.018)*np.minimum(1,(N/SR-t)/.022)
+    return y
+
+def write(path,y):
+    assert np.isfinite(y).all() and np.max(np.abs(y))<1
+    pcm=np.rint(y*8388607).astype('<i4').view(np.uint8).reshape(-1,4)[:,:3].copy()
+    with wave.open(str(path),'wb') as w:
+        w.setnchannels(1); w.setsampwidth(3); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    with wave.open(str(path),'rb') as w:
+        assert w.getnframes()==len(y) and w.getsampwidth()==3 and w.getframerate()==SR
+        print(path.name, w.getnframes(), len(y)/SR, 's', 'peak',20*np.log10(np.max(abs(y))), 'dBFS', 'clipped',np.count_nonzero(np.abs(y)>=1))
+
+def main():
+    base=Path(__file__).parent
+    parts=[]
+    for i,(line,grid) in enumerate(zip(LINES,GRID,strict=True)):
+        parts.append(render(line,grid,81+i))
+        print('Rendered line',i+1,flush=True)
+    y=np.concatenate([np.zeros(round(.12*SR)),*[np.concatenate([a,np.zeros(round(.24*SR))]) for a in parts],np.zeros(round(.45*SR))])
+    write(base/'chatling_voice_008_verse_2.wav', y*.55/np.max(np.abs(y)))
+
+if __name__=='__main__': main()
