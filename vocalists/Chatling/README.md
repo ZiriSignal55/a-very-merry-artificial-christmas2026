@@ -1,3 +1,10 @@
 # Chatling — baritone
 
-Voice 003 (Merry Christmas) is producer-approved as a vocal audition. Preserve its source and renders; use new version numbers for new experiments. Voice 004 was an O Llama audition, not a final carol stem. Source and recordings are not uploaded here yet.
+## Preserved audition sources
+
+- [Voice 001](chatling_voice_001.py) — initial vowel audition.
+- [Voice 002](chatling_voice_002.py) — articulated Merry Christmas experiment.
+- [Voice 003](chatling_voice_003.py) — producer-approved Merry Christmas voice reference.
+- [Voice 004](chatling_voice_004.py) — O Llama audition; not a final carol stem.
+
+Run the individual scripts with Python 3, NumPy and SciPy in a writable working copy. Voice 003 writes dry and room WAV files beside its source. Existing audition engines are preserved; adapt the approved Voice 003 in a new version for the locked score. The audition WAV binaries themselves are not committed in this change.
