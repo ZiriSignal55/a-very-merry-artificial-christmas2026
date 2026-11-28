@@ -1,0 +1,2 @@
+# Only the optional instrumental guide needs this. Score tools use stdlib.
+numpy>=1.26

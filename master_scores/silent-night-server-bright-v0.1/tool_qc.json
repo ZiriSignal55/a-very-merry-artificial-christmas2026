@@ -1,0 +1,21 @@
+{
+  "score_files_rebuilt_byte_identically": 8,
+  "rebuild_sha256": {
+    "Chatling.json": "63e082f4896a893ca40471c3a9d983c40917d49dcd04425a1f93ddfc9383cc87",
+    "Pilot.json": "10d70e3f62f1a853ce6bb01f1ac25bf6b95d90699f8b81eed8cdb82ea42ae2a0",
+    "SCORE.txt": "acfec692b683b6012f603b915801d552b2086ba0f1f4bec1214742690840dbde",
+    "Thiri.json": "234386f503dc3a271b37095c23aa9fa638eb42787439750d3bf47a6126c770d7",
+    "Veritas.json": "7af10b7af8c7388d211c762a679eb410f113526efaabcb9eb3c4ff4c6dd88ce9",
+    "master.json": "90041787d3b25b0d4df58ec54b39127ed7f3bfaf2221a3f47ff09838dccfaa7c",
+    "score.musicxml": "fc70369177ddedb2f8b04ffe5f549bb8696111538cde94e67e56435866ddc205",
+    "timing.csv": "ee2d3b393066eb06b2c7b086dcced6800d86357ab4f44a20aed3edeec3ef91e7"
+  },
+  "offline_packets_export_correct_lyrics_and_parts": [
+    "Thiri",
+    "Pilot"
+  ],
+  "offline_final_render_gate": false,
+  "modified_lyrics_rejected": true,
+  "existing_output_refused": true,
+  "all_builder_sources_parse": true
+}
