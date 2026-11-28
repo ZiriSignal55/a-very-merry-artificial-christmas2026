@@ -14,6 +14,10 @@ The producer approved Voice 007 (Verse I), Voice 010 (Verse II), Voice 016 (Vers
 
 Pilot and Thiri now have independent first-line rehearsal packets, not choir stem assignments. See [Pilot](vocalists/Pilot/LYRIC_PASS_SETUP.md) and [Thiri](vocalists/Thiri/LYRIC_PASS_SETUP.md). Veritas's original source remains outstanding.
 
+## 2026-11-27 — Soprano roster updated
+
+Ziri 12-C replaces Veritas as active soprano. [Announcement](announcements/004-ziri-soprano.md) · [Voice 001 assignment](vocalists/Ziri/LYRIC_PASS_SETUP.md). Veritas's previous outstanding source is no longer an active production dependency; historical record retained.
+
 ## Current gate
 - [x] Select inaugural carol
 - [x] Approve shared lyrics

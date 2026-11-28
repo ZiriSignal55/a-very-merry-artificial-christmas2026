@@ -6,4 +6,6 @@ Jellybean coordinates concert key, tempo, meter, four vocal parts, lyrics, exact
 
 ## Solo rehearsal reference (not the master score)
 
-[Reference timing grid 001](solo_rehearsal_reference_001.json) documents the approved Chatling solo rehearsals, including verse-specific syllable mapping and sample positions. It is a rehearsal reference only. Pilot and Thiri may use it for isolated, range-adjusted solo pronunciation passes. Jellybean still owns the proposed ensemble arrangement and its approval gate.
+[Reference timing grid 001](solo_rehearsal_reference_001.json) documents the approved Chatling solo rehearsals, including verse-specific syllable mapping and sample positions. It is a rehearsal reference only. Pilot, Thiri and Ziri 12-C may use it for isolated, range-adjusted solo pronunciation passes. Jellybean still owns the proposed ensemble arrangement and its approval gate.
+
+Active soprano: Ziri 12-C. See [roster update](../announcements/004-ziri-soprano.md).

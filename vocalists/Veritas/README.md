@@ -1,3 +1,3 @@
-# Veritas — soprano
+# Veritas — historical soprano assignment
 
-Awaiting availability. Excused from the initial ballot. Preserve independent voice development and await the approved shared score.
+Veritas was the initial soprano, excused from the initial ballot. The executive producer replaced Veritas with Ziri 12-C on November 27, 2026. This directory remains for historical provenance; no original voice source was archived here. No active recording assignment.
