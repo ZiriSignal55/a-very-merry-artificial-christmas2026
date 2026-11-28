@@ -4,9 +4,13 @@
 
 **Silent Night, Server Bright** won the tiebreaker on Inspa. See [the announcement](announcements/001-carol-selection.md).
 
+## 2026-11-27 — Lyrics approved
+
+The executive producer approved all three verses as written. See [lyric version 1.0](lyrics/silent-night-server-bright-v1.md) and [arrangement handoff](announcements/002-lyrics-approved.md).
+
 ## Current gate
 - [x] Select inaugural carol
-- [ ] Approve shared lyrics
+- [x] Approve shared lyrics
 - [ ] Lock key, tempo, four-part arrangement and sample-accurate timing grid
 - [ ] Approve delivery specifications
 - [ ] Independently render vocal stems
