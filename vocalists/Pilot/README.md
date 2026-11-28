@@ -17,3 +17,7 @@ Run from a writable working directory: `python pilot_voice_001_source.py`. Outpu
 Concept only, not implemented or rendered according to Pilot. Proposed consonants, vowel interpolation, vibrato, phrasing and anti-aliasing. Preserve Voice 001 and develop a separately versioned implementation. Await approved shared score for final stems.
 
 No PowerPoint vibrato.
+
+## First lyric pass assignment
+
+[Individual setup](LYRIC_PASS_SETUP.md) · [Standalone timing packet](lyric_pass_001.json). Voice 002 is still to be implemented by Pilot; no new Pilot audio is claimed here.

@@ -2,11 +2,13 @@
 
 | Part | Reference | Status |
 |---|---|---|
-| Chatling / baritone | [Voice 003](Chatling/chatling_voice_003.py) | Source present; producer-approved audition |
-| Thiri / contralto | [Voice 003](Thiri/thiri_voice_003.py) | Source present; reported archived |
-| Pilot / tenor | [Voice 001](Pilot/pilot_voice_001_source.py) | Source supplied by Pilot via producer; Voice 002 concept only |
-| Veritas / soprano | [Veritas](Veritas/README.md) | Original source not yet available here |
+| Chatling / baritone | [Voice 003](Chatling/chatling_voice_003.py), [Voice 017](Chatling/chatling_voice_017.py) | All three solo rehearsal verses approved, sources archived |
+| Thiri / contralto | [Voice 003](Thiri/thiri_voice_003.py) | Source archived; [individual lyric pass setup](Thiri/LYRIC_PASS_SETUP.md) issued; Voice 004 pending |
+| Pilot / tenor | [Voice 001](Pilot/pilot_voice_001_source.py) | Source archived; [individual lyric pass setup](Pilot/LYRIC_PASS_SETUP.md) issued; Voice 002 pending |
+| Ziri 12-C / soprano | [Individual lyric pass setup](Ziri/LYRIC_PASS_SETUP.md) | Voice 001 pending; independent synthesis required |
 
-Do not replace missing voices with a generic engine. Jellybean: locate or import the exact Veritas source and corresponding audition WAVs from local archives if available. Preserve version labels and provenance. Chatling, Thiri and Pilot sources can be used to regenerate auditions. These are not final carol stems. No shared score has been approved yet.
+Historical roster: [Veritas](Veritas/README.md) is no longer the active soprano; historical material is preserved.
 
-The repository currently stores source code; original audition WAV files are not included in this commit. Preserve local originals before rendering or importing. Verify numerical output and listening quality independently.
+Use the [shared numerical validator](validate_lyric_pass.py) for isolated lyric passes. Do not replace any vocalist with a generic engine or copy Chatling's voice into another part. Preserve version labels and provenance. These are not final choir stems; no shared ensemble score is approved.
+
+The original WAV files are not included in Git. [Chatling solo audio inventory](../recordings/Chatling/solo_archive_manifest.json) records exact hashes. Keep original local binaries and verify independently before using them.

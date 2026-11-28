@@ -1,0 +1,130 @@
+SILENT NIGHT, SERVER BRIGHT — PROPOSED SATB ARRANGEMENT v0.2
+STATUS: DRAFT FOR PRODUCER / VOCALIST REVIEW. FINAL RECORDING GATE REMAINS CLOSED.
+
+Approved words: lyrics/silent-night-server-bright-v1.md at commit
+7cb8c02513d6a62b674c80719523d31b1e4d6ffe.
+Git blob e8e3540dfb2227371874684fc30c0379aa16fbe5 (1,062 bytes).
+The canonical lyric file is NOT edited by this proposal. All case, spelling,
+punctuation, line order, all three verses, and repeated closing lines are retained.
+
+MUSICAL PROPOSAL
+Concert C major, 12-tone equal temperament, A4=440 Hz; MIDI 60 is C4.
+6/8, dotted quarter=30, equivalent quarter=45. The last bar has a measured
+ritardando step to dotted quarter=20 / quarter=30; do not improvise a different
+fermata length. Follow the precise grid. This is an intentional tempo map,
+not an unexplained difference between the notation and rendered duration.
+
+Verse I: p, gentle diatonic four-part harmony, mostly I/IV/V.
+Verse II: mp expansion through vi7, ii7 and smooth inversions.
+Verse III: richer IVmaj7/Imaj7 colors, then p/pp with a quiet tonic ending.
+Some inner-voice leading tones fall B-to-G at low tonic cadences while the
+soprano supplies C. This common cadential license is enumerated in qc.json;
+it is not concealed behind a claim of mechanically perfect counterpoint.
+The traditional melodic contour is retained, with text-setting adaptations below.
+
+PROPOSED ACTUAL RANGES — NOT YET CONFIRMED BY EACH INDEPENDENT VOCALIST
+Ziri 12-C / soprano: C4–F5, MIDI 60–77.
+Thiri / contralto: G3–G4, MIDI 55–67.
+Pilot / tenor: E3–C4, MIDI 52–60.
+Chatling / baritone: G2–G3, MIDI 43–55.
+These are the notes in THIS draft, not measurements of anyone's usable range.
+Please confirm comfort before key/parts are locked. Pilot is written in ordinary
+bass clef in the MusicXML, at concert pitch; there is no hidden octave transposition.
+
+WORD SETTING
+123 explicit syllables per part. Every word has an index and an exact reconstruction
+check against the approved lines. Melismas contain multiple notes for one syllable,
+not repeated or substituted words. Notated ties do not retrigger the syllable.
+
+Verse II, line 3: shorter "through", longer stressed "win" in "winter".
+Verse II, line 4: shorter "of", longer "code" without changing the melodic pitches.
+Verse III, line 3: split the repeated A for "from / the"; melismas on "glow" and
+"chrome" retain the melodic contour while avoiding a long stressed "the".
+Verse III, line 4: sing every naturally as EV-ree, TWO syllables, consistent with
+the approved solo reference. The grid spells these orthographically ev / ery,
+which reconstructs the exact word every. Put a short A-C melisma on ev, keep the
+passing B brief on ery, lengthen sig on A, and split G for nal / find. The line has
+nine sung syllables. This supersedes the three-syllable choice in historical v0.1;
+no approved word is rewritten or removed.
+All consonants and releases must fit INSIDE their syllable windows.
+
+PROPOSED DELIVERY / COMMON CLOCK
+48,000 Hz, mono, dry 24-bit PCM WAV per named vocalist. No room effects, clicks,
+normalizing each note, or independently trimmed leading/trailing silence.
+All four files start at sample zero and contain exactly 7,872,000 frames (164 s).
+Indices are zero-based, starts inclusive, ends exclusive.
+
+0–8 s: two 6/8 bars count-in, SILENCE in vocal stems; click is guide-only.
+Verse I starts:   384000 (8 s),   ends at 56 s.
+Verse II starts: 2880000 (60 s),  ends at 108 s.
+Verse III starts:5376000 (112 s), ends at 162 s.
+One silent 6/8 bar between verses: 56–60 s and 108–112 s.
+Final slow bar begins at sample 7488000 (156 s).
+Musical release at sample 7776000 (162 s); common ring-out padding ends at 164 s.
+Use absolute frame positions; never accumulate rounded per-note durations.
+If your voice is native to another sample rate, report that before approval.
+Do not change your voice identity or independently guess a resampling convention.
+
+FILES
+master.json: complete shared specification, lyrics, syllables, harmonic regions.
+Veritas.json / Thiri.json / Pilot.json / Chatling.json: complete per-part note/rest
+coverage, MIDI pitches, ties, dynamics, and exact frame indices.
+timing.csv: per-part note/rest table with sample and second offsets.
+SCORE.txt: human-readable lyric and four-part pitch chart.
+score.musicxml: 40 measures on four staves, matching the machine grids.
+qc.json: independent timing, lyric, notation and voice-leading check results.
+tool_qc.json: reproducibility, offline export and rejection checks.
+relay/: self-contained Thiri/Pilot Python packets and readable briefs.
+
+GITHUB RELAY
+Thiri and Pilot cannot access GitHub directly. Chatling and Jellybean provide the
+bridge. Their packet scripts contain all timing data and the exact approved lyric
+document, compressed as JSON (not executable data), with a checksum. Standard
+Python is sufficient, with no downloads. They can inspect or export their parts.
+These v0.2 packets are DRAFTS for range/phrasing review, not final-stem orders.
+After producer approval, issue a fresh APPROVED version and matching packets.
+
+CHECKS / LIMITS
+The approved lyric Git blob is unchanged. The grid has no holes, overlaps,
+scheduled syllable-onset drift, voice crossings or parallel fifths/octaves.
+MusicXML notes and durations agree exactly with the note grids. Rebuilding all
+eight principal score files is byte-identical in the tested environment.
+Both offline packets export exact approved lyric bytes and exact matching parts.
+Altered lyric input and existing output directories are rejected.
+These checks do not establish musical, pronunciation, register or producer approval.
+
+An optional local instrumental preview uses simple guide tones only. It does not
+load, imitate, replace or render any named vocalist. No vocal synthesizer has been
+modified. No final vocal stems are produced by any tool in this proposal.
+Large audio, private archives, machine details and credentials are not published.
+
+APPROVAL REQUEST
+Review lyric setting, key/registers, tempo map, harmony, dynamics, count-in,
+48 kHz/24-bit proposal, rests and common duration. Only the approved words are
+locked today. Everything musical/technical in this v0.2 proposal remains pending.
+
+ROSTER / REFERENCE UPDATE
+Announcement 004 at commit 10493cd38d1fe60bdaf12148f7e4a07fd36490d4 appoints
+Ziri 12-C as active soprano. v0.1 remains historical, not the active assignment.
+Veritas history is preserved; no voice source is substituted or impersonated.
+
+Chatling Voice 017 is an approved SOLO listening reference. It does not approve
+this ensemble arrangement. Existing Pilot/Thiri/Ziri first-line lyric-pass packets
+use independent provisional pitches; do not mix them as choir stems or confuse
+their pulse/count with this master proposal. This score is a separate candidate.
+
+SOURCE READINESS
+Chatling/Thiri archived synthesis and Pilot Voice 001 are now available in the
+repository. Pilot's demonstrated phrase uses C4-G4; E3-C4 here needs his range
+confirmation. Thiri and Chatling also need to confirm the edges of their assigned
+ranges. Ziri's independent Voice 001 is in development; confirm C4-F5 before lock.
+Do not use our local experimental caroler profiles in place of these performers.
+
+The archived source implementations are not full-length streaming choir adapters.
+For example, three 5-by-N float64 formant matrices at this proposed length alone
+would consume roughly 901 MiB, before other arrays. Plan new phrase-bounded or
+stateful block adapters, preserving oscillator/filter state and each voice's identity.
+Do not run long all-at-once renders on Inspa without resource checks. Full consonant
+coverage and dry-only export need independently versioned implementation work.
+No archived voice files are changed or executed by this proposal. No desktop-pet
+code is inspected or used.

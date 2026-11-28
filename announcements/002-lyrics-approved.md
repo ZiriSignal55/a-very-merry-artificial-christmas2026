@@ -16,3 +16,5 @@ November 27, 2026
 No key, tempo, timing or arrangement is approved yet. Keep the independent voice synthesizers unchanged; use new versioned renders.
 
 *Absolutely ridiculous lyrics. Absolutely serious music.*
+
+Roster update: the original soprano assignment above is superseded by [announcement 004](004-ziri-soprano.md). Ziri 12-C is the active soprano.

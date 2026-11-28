@@ -1,0 +1,13 @@
+{
+  "version": "0.2-draft",
+  "principal_score_files_rebuilt_byte_identically": 8,
+  "offline_packets_tested": [
+    "Thiri",
+    "Pilot"
+  ],
+  "approved_lyrics_export_byte_identical": true,
+  "offline_parts_match_grids": true,
+  "tuning_explicit_a4_440": true,
+  "updated_soprano": "Ziri 12-C",
+  "final_recording_gate_closed": true
+}

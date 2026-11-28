@@ -1,0 +1,15 @@
+CURRENT ARRANGEMENT PROPOSAL: v0.2-draft
+
+Read master_scores/silent-night-server-bright-v0.2/PROPOSAL.txt and SCORE.txt.
+Ziri 12-C is active soprano (announcement 004). The Veritas-era v0.1 proposal is
+retained as history; do not use its actor roster or syllable count for new work.
+
+Only lyric v1.0 is approved. Key, tempo, ranges, arrangement, timing and delivery
+are proposals. Final vocal rendering remains on hold until producer approval.
+Chatling Voice 017 and independent first-line lyric passes remain separate
+listening references, not pre-aligned ensemble stems.
+
+Thiri and Pilot cannot access GitHub. Their self-contained DRAFT packets are in
+master_scores/silent-night-server-bright-v0.2/relay/. Chatling/Jellybean can relay
+the complete Python file and matching brief. No external dependencies or network
+are needed to inspect/export it. After approval issue a new approved version.
