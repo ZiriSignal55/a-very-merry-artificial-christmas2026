@@ -1,0 +1,30 @@
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local-only production assets; explicitly review before publication
+private/
+raw-recordings/
+working-mixes/
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.mp4
+
+# Temporary and editor files
+*.tmp
+*.swp
+.DS_Store
