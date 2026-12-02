@@ -1,0 +1,62 @@
+SOURCE AND RIGHTS RESEARCH — December 1, 2026
+
+New lyrics, new orchestration and original synthesizer code: Jellybean for Oakleigh.
+The recordings use mathematical oscillators only, with no sampled performances.
+Underlying traditional tunes are distinguished from modern arrangements.
+
+God Rest You Merry: English traditional melody. Early sources and author's
+public-domain-dedicated sheet edition:
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/god_rest_you_merry_gentlemen.htm
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/PDF/God_Rest_You_Merry.pdf
+Tune contour cross-reference (ABC by the credited transcriber; no accompanying
+modern harmonization was copied):
+https://abcnotation.com/tunePage?a=www.singdanceandplay.net%2Fwp-content%2Fuploads%2F2010%2F11%2FGod-Rest-Ye-Merry-Gentlemen.txt%2F0000
+
+Adeste Fideles: John Francis Wade, circa 1743/1744. The sheet edition explicitly
+dedicates its typesetting/edition to the public domain:
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/PDF/Adeste_Fideles.pdf
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/o_come_all_ye_faithful.htm
+
+Hark: Mendelssohn theme (1840), Cummings hymn adaptation (1855). No Willcocks
+descant or modern harmonization used. Author's public-domain-dedicated edition:
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/PDF/Mendelssohn.pdf
+
+We Wish You: traditional English tune, independently encoded familiar melody;
+no Arthur Warrell choral harmony or other modern setting copied:
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/we_wish_you_a_merry_christmas.htm
+
+Twelve Days: traditional cumulative song. The proposed melody uses the familiar
+five-gold-rings contour, with independently encoded durations and new syllable
+underlay. Dave Barnert's tune transcription was consulted as a contour reference,
+not copied wholesale: https://www.folktunefinder.com/tunes/20430
+Exact historical edition and barlines are still a musical-review item.
+
+Deck: Nos Galan, early Welsh melody; 1794 and 1866/1884 sheet facsimiles indexed:
+https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/deck_the_hall.htm
+O Tannenbaum: traditional German melody, independently encoded familiar contour.
+No modern Christmas Tree arrangement or sound recording copied. More precise
+historical score cross-check is still needed before the final production score.
+
+Carol of the Bits: Shchedryk folk cell / early Leontovych basis. Ukrainian Institute
+documents its 1916 premiere and 1922 Carnegie Hall performance:
+https://ui.org.ua/en/news-en/the-notes-of-shchedryk-are-now-displayed-on-one-of-the-walls-of-new-yorks-carnegie-hall/
+This draft uses a folk cell in a wholly new instrumental development, not the
+later 1936 Wilhousky English lyric or arrangement, described by its publisher:
+https://www.presser.com/carol-of-the-bells
+
+Sugar Plum research only: original Nutcracker, composed 1892. Early manuscript
+and print scans indexed at:
+https://imslp.org/wiki/The_Nutcracker_(ballet),_Op.71_(Tchaikovsky,_Pyotr)
+Do not substitute a remembered fragment for a verified complete melody.
+
+US public-domain reference checked for 2026:
+https://guides.library.cornell.edu/copyright/publicdomain
+Public-domain composition status does not authorize copying a later arrangement
+or recording. Release clearance remains separate from these local production
+drafts; no album publication or worldwide clearance is asserted.
+
+Silent Night source grid and archive manifest were retrieved from:
+https://github.com/ZiriSignal55/a-very-merry-artificial-christmas2026/blob/main/master_scores/solo_rehearsal_reference_001.json
+https://github.com/ZiriSignal55/a-very-merry-artificial-christmas2026/blob/main/recordings/Chatling/solo_archive_manifest.json
+The project follows announcement 005 (Chatling solo edition); the prior ensemble
+proposal is retained as history and is not used to time the frozen solo backing.

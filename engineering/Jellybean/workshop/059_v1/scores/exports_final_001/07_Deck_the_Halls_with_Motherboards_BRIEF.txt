@@ -1,0 +1,23 @@
+Deck the Halls with Motherboards
+DRAFT 059: independent listening review pending.
+Inspa (bonus instrumental artist)
+C major; 4/4; quarter=132
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+4420364 total frames; 92.090917 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    1.818–    9.091  Variation 1
+    9.091–   16.364  Variation 1
+   16.364–   23.636  Variation 1
+   23.636–   30.909  Variation 1
+   30.909–   38.182  Variation 2
+   38.182–   45.455  Variation 2
+   45.455–   52.727  Variation 2
+   52.727–   60.000  Variation 2
+   60.000–   67.273  Variation 3
+   67.273–   74.545  Variation 3
+   74.545–   81.818  Variation 3
+   81.818–   89.091  Variation 3
+
+{}

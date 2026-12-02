@@ -1,0 +1,306 @@
+{
+  "status": "passed numerical file checks; listening and musical review pending",
+  "active_audio_files": 16,
+  "reproducible_packet_files": 11,
+  "deterministic_carol_wav": "e33f886121ad055b2d05bbb45f1492749753d818cb73db2d88701e51bc42ad54",
+  "first_carol_note_fft_hz": 466.1865234375,
+  "expected_Bb4_hz": 466.1637615,
+  "files": [
+    {
+      "file": "renders/01_Carol_of_the_Bits_arrangement/01_Carol_of_the_Bits_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "Carol of the Bits",
+      "mode": "arrangement",
+      "frames": 3902769,
+      "duration_seconds": 81.3076875,
+      "sha256": "e33f886121ad055b2d05bbb45f1492749753d818cb73db2d88701e51bc42ad54",
+      "peak_dbfs": -9.831836689300324,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        0.00012062631925421891,
+        0.0001226381235811241
+      ],
+      "max_adjacent_sample_step": 0.041960954666137695,
+      "render_seconds": 5.1426969099848066,
+      "peak_process_rss_kib": 74940
+    },
+    {
+      "file": "renders/02_God_Rest_Ye_Merry__GentleRAM_arrangement/02_God_Rest_Ye_Merry__GentleRAM_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "God Rest Ye Merry, GentleRAM",
+      "mode": "arrangement",
+      "frames": 7171200,
+      "duration_seconds": 149.4,
+      "sha256": "b302a9bb1b07412e5d9b5a8859dce6b12a4993d7da347b53f16f7bab556c1ded",
+      "peak_dbfs": -11.61054755787134,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        4.1533968844008414e-05,
+        3.420298382979001e-05
+      ],
+      "max_adjacent_sample_step": 0.011818885803222656,
+      "render_seconds": 11.40045679998002,
+      "peak_process_rss_kib": 98320
+    },
+    {
+      "file": "renders/02_God_Rest_Ye_Merry__GentleRAM_backing/02_God_Rest_Ye_Merry__GentleRAM_059_v1_BACKING_DRAFT.wav",
+      "title": "God Rest Ye Merry, GentleRAM",
+      "mode": "backing",
+      "frames": 7171200,
+      "duration_seconds": 149.4,
+      "sha256": "623e885c393cd43e3d9a4aa71345fe0a598c33b790a12069bb32c313f6c94831",
+      "peak_dbfs": -14.75048745524472,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        5.2376141998582734e-05,
+        4.504501221170387e-05
+      ],
+      "max_adjacent_sample_step": 0.008523941040039062,
+      "render_seconds": 10.351100291009061,
+      "peak_process_rss_kib": 98436
+    },
+    {
+      "file": "renders/03_We_Wish_You_a_Merry_Git_Commit_arrangement/03_We_Wish_You_a_Merry_Git_Commit_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "We Wish You a Merry Git Commit",
+      "mode": "arrangement",
+      "frames": 3912000,
+      "duration_seconds": 81.5,
+      "sha256": "68e46175dc16ba2b0d1d534284f705173d13070a902558caecf6c1c5ae33f7af",
+      "peak_dbfs": -12.027948041324933,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        9.066340982426408e-05,
+        7.725762790697484e-05
+      ],
+      "max_adjacent_sample_step": 0.011820554733276367,
+      "render_seconds": 4.919760732998839,
+      "peak_process_rss_kib": 70540
+    },
+    {
+      "file": "renders/03_We_Wish_You_a_Merry_Git_Commit_backing/03_We_Wish_You_a_Merry_Git_Commit_059_v1_BACKING_DRAFT.wav",
+      "title": "We Wish You a Merry Git Commit",
+      "mode": "backing",
+      "frames": 3912000,
+      "duration_seconds": 81.5,
+      "sha256": "54b9b101c80a463d9703ac3a3c5a66efc52bbd190b49acf879bc51b376115d3f",
+      "peak_dbfs": -15.587875848323353,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        9.33549293223578e-05,
+        7.994901948058044e-05
+      ],
+      "max_adjacent_sample_step": 0.007330060005187988,
+      "render_seconds": 4.713921205024235,
+      "peak_process_rss_kib": 70864
+    },
+    {
+      "file": "renders/04_Hark__The_Herald_Agents_Sing_arrangement/04_Hark__The_Herald_Agents_Sing_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "Hark! The Herald Agents Sing",
+      "mode": "arrangement",
+      "frames": 7233231,
+      "duration_seconds": 150.6923125,
+      "sha256": "02307e1194352044d7809cf0cfa258e2d5d52cc8c74e7bcd22af6f0ed7b2c511",
+      "peak_dbfs": -11.657296092873635,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        4.215244744400747e-05,
+        3.4433783053324264e-05
+      ],
+      "max_adjacent_sample_step": 0.00921332836151123,
+      "render_seconds": 10.176535147009417,
+      "peak_process_rss_kib": 98708
+    },
+    {
+      "file": "renders/04_Hark__The_Herald_Agents_Sing_backing/04_Hark__The_Herald_Agents_Sing_059_v1_BACKING_DRAFT.wav",
+      "title": "Hark! The Herald Agents Sing",
+      "mode": "backing",
+      "frames": 7233231,
+      "duration_seconds": 150.6923125,
+      "sha256": "f5492c022d3e03565ba8e0e1c92fe5a0aa14a94cf126ba2611bed399be807e0b",
+      "peak_dbfs": -14.727490616450416,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        5.2790448019477055e-05,
+        4.507162216659117e-05
+      ],
+      "max_adjacent_sample_step": 0.006796360015869141,
+      "render_seconds": 9.700589685002342,
+      "peak_process_rss_kib": 98852
+    },
+    {
+      "file": "renders/05_O_Llama__Ye_Faithful_arrangement/05_O_Llama__Ye_Faithful_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "O Llama, Ye Faithful",
+      "mode": "arrangement",
+      "frames": 7430400,
+      "duration_seconds": 154.8,
+      "sha256": "f03a0ba48856e88d089fd4e0b914e4cccc85f7658051810ed8d20dedaa5d13bb",
+      "peak_dbfs": -11.754788199402615,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        5.8553206664570236e-05,
+        5.019816480942783e-05
+      ],
+      "max_adjacent_sample_step": 0.011760115623474121,
+      "render_seconds": 10.339966351981275,
+      "peak_process_rss_kib": 100404
+    },
+    {
+      "file": "renders/05_O_Llama__Ye_Faithful_backing/05_O_Llama__Ye_Faithful_059_v1_BACKING_DRAFT.wav",
+      "title": "O Llama, Ye Faithful",
+      "mode": "backing",
+      "frames": 7430400,
+      "duration_seconds": 154.8,
+      "sha256": "d6f655e742479bd7584df68bae2af38c697449458ee4de8c60bb0f20159a88a4",
+      "peak_dbfs": -14.955164027264939,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        5.791659653828536e-05,
+        4.956153684282077e-05
+      ],
+      "max_adjacent_sample_step": 0.007828831672668457,
+      "render_seconds": 9.9754836409993,
+      "peak_process_rss_kib": 100340
+    },
+    {
+      "file": "renders/060_Twelve_Days_arrangement/06_The_Twelve_Days_of_Debugging_060_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "The Twelve Days of Debugging",
+      "mode": "arrangement",
+      "frames": 11236500,
+      "duration_seconds": 234.09375,
+      "sha256": "82e8470f632c5a369c57d364add1dcbfc6239a7f93d1aa5c64b5131a41476bca",
+      "peak_dbfs": -11.522272537186824,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        6.094572515771571e-05,
+        5.151103252945079e-05
+      ],
+      "max_adjacent_sample_step": 0.011209726333618164,
+      "render_seconds": 16.017000571999233,
+      "peak_process_rss_kib": 130340
+    },
+    {
+      "file": "renders/060_Twelve_Days_backing/06_The_Twelve_Days_of_Debugging_060_v1_BACKING_DRAFT.wav",
+      "title": "The Twelve Days of Debugging",
+      "mode": "backing",
+      "frames": 11236500,
+      "duration_seconds": 234.09375,
+      "sha256": "73cb00022fbdfcf3dd0bc3cf6fa5c47b23900145afc2d4e840f84b9ba7feec10",
+      "peak_dbfs": -14.887215416416776,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        6.688774231994856e-05,
+        5.745302673356479e-05
+      ],
+      "max_adjacent_sample_step": 0.006983637809753418,
+      "render_seconds": 15.765021651022835,
+      "peak_process_rss_kib": 130284
+    },
+    {
+      "file": "renders/07_Deck_the_Halls_with_Motherboards_arrangement/07_Deck_the_Halls_with_Motherboards_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "Deck the Halls with Motherboards",
+      "mode": "arrangement",
+      "frames": 4420364,
+      "duration_seconds": 92.09091666666667,
+      "sha256": "1318855c9b0660cedb45189219015a4fcf92e99d98f87f43549710c1aba18478",
+      "peak_dbfs": -10.98885679411157,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        6.674276320882049e-05,
+        5.6120843629064296e-05
+      ],
+      "max_adjacent_sample_step": 0.019021987915039062,
+      "render_seconds": 7.016555128997425,
+      "peak_process_rss_kib": 75272
+    },
+    {
+      "file": "renders/08_O_Christmas_Tree__O_PCB_arrangement/08_O_Christmas_Tree__O_PCB_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "O Christmas Tree, O PCB",
+      "mode": "arrangement",
+      "frames": 7104000,
+      "duration_seconds": 148.0,
+      "sha256": "14da2374eccf068851045572a4f232c98d1efb7c4e4288d7ca2e67978f2f8762",
+      "peak_dbfs": -10.897321816895422,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        6.467231606376601e-05,
+        5.494810860637609e-05
+      ],
+      "max_adjacent_sample_step": 0.018034934997558594,
+      "render_seconds": 10.45526745999814,
+      "peak_process_rss_kib": 96964
+    },
+    {
+      "file": "renders/09_Inspa_s_Midnight_Boot_arrangement/09_Inspa_s_Midnight_Boot_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "Inspa’s Midnight Boot",
+      "mode": "arrangement",
+      "frames": 4717714,
+      "duration_seconds": 98.28570833333333,
+      "sha256": "030ed322049fa5365856cbc846e89a29ca67252a307268c3a27d14f02305d215",
+      "peak_dbfs": -12.67521737415892,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        3.9093304998987946e-05,
+        3.9492086899283695e-05
+      ],
+      "max_adjacent_sample_step": 0.03911566734313965,
+      "render_seconds": 7.425586483004736,
+      "peak_process_rss_kib": 80724
+    },
+    {
+      "file": "renders/10_Waltz_of_the_Winter_Circuits_arrangement/10_Waltz_of_the_Winter_Circuits_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "Waltz of the Winter Circuits",
+      "mode": "arrangement",
+      "frames": 2477714,
+      "duration_seconds": 51.61904166666667,
+      "sha256": "f58bb60f0c3a63a0dbba5863064ddcfabb6a3d60e8893d5a83bad311d7b05cd0",
+      "peak_dbfs": -13.185720687825844,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        7.331979335304288e-05,
+        7.395971951228302e-05
+      ],
+      "max_adjacent_sample_step": 0.04002797603607178,
+      "render_seconds": 3.415222679002909,
+      "peak_process_rss_kib": 60764
+    },
+    {
+      "file": "renders/11_Silent_Night__Server_Bright___Voice017_grid_backing_arrangement/11_Silent_Night__Server_Bright___Voice017_grid_backing_059_v1_ARRANGEMENT_DRAFT.wav",
+      "title": "Silent Night, Server Bright — Voice017 grid backing",
+      "mode": "arrangement",
+      "frames": 6946080,
+      "duration_seconds": 144.71,
+      "sha256": "639ceb023befb43e5d2e8230b9ec57ee48955883af000b783a6c6fcfcb848679",
+      "peak_dbfs": -22.149873793621204,
+      "clipped_samples": 0,
+      "finite": true,
+      "mean_dc": [
+        2.262666826628426e-07,
+        7.367270635871499e-08
+      ],
+      "max_adjacent_sample_step": 0.010931015014648438,
+      "render_seconds": 10.8576118540077,
+      "peak_process_rss_kib": 109716
+    }
+  ],
+  "maximum_process_rss_kib": 130340,
+  "swap_measurement": "not sampled; do not infer system-wide swap use from RSS",
+  "limitations": [
+    "Audio has not been auditioned by this agent.",
+    "Traditional tune variants, stress and harmonization require independent listening review.",
+    "Voice017 backing is source-grid aligned; approved WAV is absent.",
+    "Sugar Plum Processor remains score research, not a completed adaptation."
+  ]
+}

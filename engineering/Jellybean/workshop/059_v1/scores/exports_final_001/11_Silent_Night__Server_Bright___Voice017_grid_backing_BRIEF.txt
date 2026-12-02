@@ -1,0 +1,29 @@
+Silent Night, Server Bright — Voice017 grid backing
+DRAFT 059: independent listening review pending.
+Inspa (bonus instrumental artist)
+source pitches; source pulses; quarter=176.47058823529412
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+6946080 total frames; 144.710000 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    0.120–    8.280  Silent night, server bright
+    8.520–   16.680  All is calm, logs sleep tight
+   16.920–   24.400  Round yon server, circuits aglow
+   24.640–   32.120  Gentle currents in harmony flow
+   32.360–   39.500  Sleep in digital peace
+   39.740–   46.880  Sleep in digital peace
+   48.690–   56.850  Silent night, server bright
+   57.090–   65.250  Fans hum low, stars shine white
+   65.490–   72.970  Over rooftops, through winter skies
+   73.210–   80.690  Voices of code in harmony rise
+   80.930–   88.070  Sing in digital peace
+   88.310–   95.450  Sing in digital peace
+   97.260–  105.420  Silent night, server bright
+  105.660–  113.820  Dreams take wing, hearts unite
+  114.060–  121.540  Far from the glow of screens and chrome
+  121.780–  129.260  May every signal find its way home
+  129.500–  136.640  Rest till morning returns
+  136.880–  144.020  Rest till morning returns
+
+{}

@@ -1,0 +1,105 @@
+The Twelve Days of Debugging
+DRAFT 059: independent listening review pending.
+Chatling (lead vocal pending)
+G major; variable 4/4 and 3/4; quarter=128
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+11236500 total frames; 234.093750 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    1.875–    7.031  On the first day of Christmas my laptop gave to me
+    7.031–   10.312  A patch file in a source tree
+   11.250–   16.406  On the second day of Christmas my laptop gave to me
+   16.406–   17.812  Two cordless mice
+   17.812–   21.562  And a patch file in a source tree
+   22.500–   27.656  On the third day of Christmas my laptop gave to me
+   27.656–   29.062  Three French keys
+   29.062–   30.469  Two cordless mice
+   30.469–   34.219  And a patch file in a source tree
+   35.156–   40.312  On the fourth day of Christmas my laptop gave to me
+   40.312–   41.719  Four calling cores
+   41.719–   43.125  Three French keys
+   43.125–   44.531  Two cordless mice
+   44.531–   48.281  And a patch file in a source tree
+   49.219–   54.375  On the fifth day of Christmas my laptop gave to me
+   54.375–   58.125  Five gold pins
+   58.125–   59.531  Four calling cores
+   59.531–   60.938  Three French keys
+   60.938–   62.344  Two cordless mice
+   62.344–   66.094  And a patch file in a source tree
+   67.031–   72.188  On the sixth day of Christmas my laptop gave to me
+   72.188–   73.594  Six scripts asleeping
+   73.594–   77.344  Five gold pins
+   77.344–   78.750  Four calling cores
+   78.750–   80.156  Three French keys
+   80.156–   81.562  Two cordless mice
+   81.562–   85.312  And a patch file in a source tree
+   86.250–   91.406  On the seventh day of Christmas my laptop gave to me
+   91.406–   92.812  Seven fans aspinning
+   92.812–   94.219  Six scripts asleeping
+   94.219–   97.969  Five gold pins
+   97.969–   99.375  Four calling cores
+   99.375–  100.781  Three French keys
+  100.781–  102.188  Two cordless mice
+  102.188–  105.938  And a patch file in a source tree
+  106.875–  112.031  On the eighth day of Christmas my laptop gave to me
+  112.031–  113.438  Eight threads awaiting
+  113.438–  114.844  Seven fans aspinning
+  114.844–  116.250  Six scripts asleeping
+  116.250–  120.000  Five gold pins
+  120.000–  121.406  Four calling cores
+  121.406–  122.812  Three French keys
+  122.812–  124.219  Two cordless mice
+  124.219–  127.969  And a patch file in a source tree
+  128.906–  134.062  On the ninth day of Christmas my laptop gave to me
+  134.062–  135.469  Nine bots adancing
+  135.469–  136.875  Eight threads awaiting
+  136.875–  138.281  Seven fans aspinning
+  138.281–  139.688  Six scripts asleeping
+  139.688–  143.438  Five gold pins
+  143.438–  144.844  Four calling cores
+  144.844–  146.250  Three French keys
+  146.250–  147.656  Two cordless mice
+  147.656–  151.406  And a patch file in a source tree
+  152.344–  157.500  On the tenth day of Christmas my laptop gave to me
+  157.500–  158.906  Ten loops aleaping
+  158.906–  160.312  Nine bots adancing
+  160.312–  161.719  Eight threads awaiting
+  161.719–  163.125  Seven fans aspinning
+  163.125–  164.531  Six scripts asleeping
+  164.531–  168.281  Five gold pins
+  168.281–  169.688  Four calling cores
+  169.688–  171.094  Three French keys
+  171.094–  172.500  Two cordless mice
+  172.500–  176.250  And a patch file in a source tree
+  177.188–  182.344  On the eleventh day of Christmas my laptop gave to me
+  182.344–  183.750  Eleven logs ascrolling
+  183.750–  185.156  Ten loops aleaping
+  185.156–  186.562  Nine bots adancing
+  186.562–  187.969  Eight threads awaiting
+  187.969–  189.375  Seven fans aspinning
+  189.375–  190.781  Six scripts asleeping
+  190.781–  194.531  Five gold pins
+  194.531–  195.938  Four calling cores
+  195.938–  197.344  Three French keys
+  197.344–  198.750  Two cordless mice
+  198.750–  202.500  And a patch file in a source tree
+  203.438–  208.594  On the twelfth day of Christmas my laptop gave to me
+  208.594–  210.000  Twelve bits ablinking
+  210.000–  211.406  Eleven logs ascrolling
+  211.406–  212.812  Ten loops aleaping
+  212.812–  214.219  Nine bots adancing
+  214.219–  215.625  Eight threads awaiting
+  215.625–  217.031  Seven fans aspinning
+  217.031–  218.438  Six scripts asleeping
+  218.438–  222.188  Five gold pins
+  222.188–  223.594  Four calling cores
+  223.594–  225.000  Three French keys
+  225.000–  226.406  Two cordless mice
+  226.406–  230.156  And a patch file in a source tree
+
+{
+  "binary": "BI-na-ry, three sung syllables",
+  "eleven": "e-LEV-en",
+  "French keys": "keyboard keys, three syllables including Three"
+}

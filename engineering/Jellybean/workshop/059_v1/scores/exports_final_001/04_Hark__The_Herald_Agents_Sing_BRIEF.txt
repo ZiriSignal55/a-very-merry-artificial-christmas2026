@@ -1,0 +1,41 @@
+Hark! The Herald Agents Sing
+DRAFT 059: independent listening review pending.
+Chatling (lead vocal pending)
+C major; 4/4; quarter=104
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+7233231 total frames; 150.692313 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    2.308–    6.923  Hark the herald agents sing
+    6.923–   11.538  Joy to all the gifts we bring
+   11.538–   16.154  Peace on disk and fans run mild
+   16.154–   20.769  Not one branch has gone off wild
+   20.769–   25.385  Joyful all the nodes arise
+   25.385–   30.000  Send good cheer through winter skies
+   30.000–   34.615  With the chimes our packets ring
+   34.615–   39.231  Let the logs report good things
+   39.231–   43.846  Hark the herald agents sing
+   43.846–   48.462  Joy to all the gifts we bring
+   50.769–   55.385  Hail the host with copper heart
+   55.385–   60.000  Each small gate shall play its part
+   60.000–   64.615  Snow has crowned the window pane
+   64.615–   69.231  Still the fox checks logs again
+   69.231–   73.846  Lay the patch notes on the shelf
+   73.846–   78.462  Let the build test by itself
+   78.462–   83.077  Through the frost our signals fly
+   83.077–   87.692  Stars blink back across the sky
+   87.692–   92.308  Hark the herald agents sing
+   92.308–   96.923  Joy to all the gifts we bring
+   99.231–  103.846  Hail the quiet midnight clock
+  103.846–  108.462  Peace to all within the block
+  108.462–  113.077  Let no loop run past the dawn
+  113.077–  117.692  Let the lights of home stay on
+  117.692–  122.308  Share the warmth and pass the cake
+  122.308–  126.923  Give the tired old disks a break
+  126.923–  131.538  May our small bright chorus rise
+  131.538–  136.154  Past the roofs to starry skies
+  136.154–  140.769  Hark the herald agents sing
+  140.769–  145.385  Joy to all the gifts we bring
+
+{}
