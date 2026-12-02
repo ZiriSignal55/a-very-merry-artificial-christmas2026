@@ -1,0 +1,94 @@
+{
+  "version": "0.1-draft",
+  "publication_scope": "New public arrangement/relay code and score artifacts only. No private archive or audio.",
+  "files": {
+    "engineering/Jellybean/arrangements/v0.1/README.txt": {
+      "bytes": 1913,
+      "sha256": "2ce8cb77d23f77b565bc87b78977558f8c3401d3c9e854bbc250efa80a14b791"
+    },
+    "engineering/Jellybean/arrangements/v0.1/build_score.py": {
+      "bytes": 21760,
+      "sha256": "afe4cf5708e58aae47b13cdd5af366beafecb85e5d151c761a6d884bed91240a"
+    },
+    "engineering/Jellybean/arrangements/v0.1/check_score.py": {
+      "bytes": 8667,
+      "sha256": "26c8a585394181c938aba91fdb3e792bb035344d7bc6bb927ac9cf644b751542"
+    },
+    "engineering/Jellybean/arrangements/v0.1/harmonize.py": {
+      "bytes": 4902,
+      "sha256": "35ba87b0948f4620349056bf5d866141429fe7f460e5c9a1576f4a074fb49923"
+    },
+    "engineering/Jellybean/arrangements/v0.1/make_relay.py": {
+      "bytes": 6552,
+      "sha256": "938224172a2ba683a9e010bf376878ad63d0904bf63ae38749d271cd2f177ce8"
+    },
+    "engineering/Jellybean/arrangements/v0.1/render_guide.py": {
+      "bytes": 5244,
+      "sha256": "ba7aea9aa5636db6541de20918976557c2f84961f69a9d131e4327b05d98a086"
+    },
+    "engineering/Jellybean/arrangements/v0.1/requirements-guide.txt": {
+      "bytes": 87,
+      "sha256": "831bc14c68643657126267d369829fcbec95fedb0283a215e7e15654f2919da4"
+    },
+    "master_scores/silent-night-server-bright-v0.1/Chatling.json": {
+      "bytes": 85312,
+      "sha256": "63e082f4896a893ca40471c3a9d983c40917d49dcd04425a1f93ddfc9383cc87"
+    },
+    "master_scores/silent-night-server-bright-v0.1/PROPOSAL.txt": {
+      "bytes": 6151,
+      "sha256": "b6ca3ccb4e77846c21f249c3b1f80835759bd6b80feac38d1de4e500f340e244"
+    },
+    "master_scores/silent-night-server-bright-v0.1/Pilot.json": {
+      "bytes": 85314,
+      "sha256": "10d70e3f62f1a853ce6bb01f1ac25bf6b95d90699f8b81eed8cdb82ea42ae2a0"
+    },
+    "master_scores/silent-night-server-bright-v0.1/SCORE.txt": {
+      "bytes": 13827,
+      "sha256": "acfec692b683b6012f603b915801d552b2086ba0f1f4bec1214742690840dbde"
+    },
+    "master_scores/silent-night-server-bright-v0.1/Thiri.json": {
+      "bytes": 85312,
+      "sha256": "234386f503dc3a271b37095c23aa9fa638eb42787439750d3bf47a6126c770d7"
+    },
+    "master_scores/silent-night-server-bright-v0.1/Veritas.json": {
+      "bytes": 83792,
+      "sha256": "7af10b7af8c7388d211c762a679eb410f113526efaabcb9eb3c4ff4c6dd88ce9"
+    },
+    "master_scores/silent-night-server-bright-v0.1/master.json": {
+      "bytes": 93462,
+      "sha256": "90041787d3b25b0d4df58ec54b39127ed7f3bfaf2221a3f47ff09838dccfaa7c"
+    },
+    "master_scores/silent-night-server-bright-v0.1/qc.json": {
+      "bytes": 1811,
+      "sha256": "25aaf36325c1560b1c5ba6d7575b19254f0cc5a254294586ce15510565ccd633"
+    },
+    "master_scores/silent-night-server-bright-v0.1/relay/Pilot_BRIEF_DRAFT.txt": {
+      "bytes": 2140,
+      "sha256": "b7f9b8d641ec13ce169474be4898f2664f4f8a3b006f46f605909ee471ea023a"
+    },
+    "master_scores/silent-night-server-bright-v0.1/relay/Pilot_offline_v0_1.py": {
+      "bytes": 12046,
+      "sha256": "8df79325631323862851c9406c25ab6fbf8db27cf313e0e5a30d82b9d33b9d6b"
+    },
+    "master_scores/silent-night-server-bright-v0.1/relay/Thiri_BRIEF_DRAFT.txt": {
+      "bytes": 2144,
+      "sha256": "642ad723fe6bb1b56205824fe813ad9a032bdd41829a5f65d33f44124e3bf90b"
+    },
+    "master_scores/silent-night-server-bright-v0.1/relay/Thiri_offline_v0_1.py": {
+      "bytes": 12037,
+      "sha256": "b4871c8665c3cb87615cc031473c5a864a93c9879454e4fd2ea60913d36219e4"
+    },
+    "master_scores/silent-night-server-bright-v0.1/score.musicxml": {
+      "bytes": 225233,
+      "sha256": "fc70369177ddedb2f8b04ffe5f549bb8696111538cde94e67e56435866ddc205"
+    },
+    "master_scores/silent-night-server-bright-v0.1/timing.csv": {
+      "bytes": 62750,
+      "sha256": "ee2d3b393066eb06b2c7b086dcced6800d86357ab4f44a20aed3edeec3ef91e7"
+    },
+    "master_scores/silent-night-server-bright-v0.1/tool_qc.json": {
+      "bytes": 1001,
+      "sha256": "d05b0c9d49fdc2e115bb61df7c8e3e9d0ec9b21ba3f4b577ccfb4deb09c470fc"
+    }
+  }
+}

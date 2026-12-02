@@ -1,0 +1,73 @@
+{
+  "version": "0.1-draft",
+  "status": "draft numerical QC passed; musical/register approval pending",
+  "approved_lyric_blob_unchanged": "e8e3540dfb2227371874684fc30c0379aa16fbe5",
+  "approved_lyric_bytes": 1062,
+  "syllables_per_part": 124,
+  "notated_note_events_all_parts": 637,
+  "total_frames": 7872000,
+  "duration_seconds": 164.0,
+  "sample_rate": 48000,
+  "shared_syllable_onset_error_frames": 0,
+  "gaps_or_overlaps_in_delivery_grid": 0,
+  "voice_crossings": 0,
+  "parallel_fifths_or_octaves": 0,
+  "actual_ranges_midi": {
+    "Veritas": [
+      60,
+      77
+    ],
+    "Thiri": [
+      55,
+      67
+    ],
+    "Pilot": [
+      52,
+      60
+    ],
+    "Chatling": [
+      43,
+      55
+    ]
+  },
+  "largest_pitch_changes_semitones": {
+    "Veritas": 10,
+    "Thiri": 5,
+    "Pilot": 5,
+    "Chatling": 10
+  },
+  "musicxml_matches_machine_grid": true,
+  "explicitly_disclosed_frustrated_inner_leading_tones": [
+    {
+      "performer": "Thiri",
+      "sample": 2496000,
+      "from_midi": 59,
+      "to_midi": 55
+    },
+    {
+      "performer": "Thiri",
+      "sample": 4992000,
+      "from_midi": 59,
+      "to_midi": 55
+    },
+    {
+      "performer": "Pilot",
+      "sample": 7104000,
+      "from_midi": 59,
+      "to_midi": 55
+    },
+    {
+      "performer": "Thiri",
+      "sample": 7488000,
+      "from_midi": 59,
+      "to_midi": 55
+    }
+  ],
+  "register_suitability_verified": false,
+  "final_vocal_rendering_permitted": false,
+  "notes": [
+    "Timing, note spelling, lyric preservation and the chosen voice-leading checks are numerical checks, not listening approval.",
+    "At low tonic cadences an inner leading tone may fall B-to-G while the soprano reaches C; this is explicitly disclosed.",
+    "The separate instrumental guide is a score demonstration, not any named vocalist."
+  ]
+}

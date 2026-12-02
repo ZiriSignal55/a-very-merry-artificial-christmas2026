@@ -1,0 +1,292 @@
+[
+  {
+    "path": "engineering/Jellybean/WORKSHOP_STATUS_059.txt",
+    "bytes": 422,
+    "sha256": "b89b6670c930f8da53c0fb0158e70c2327e5ab7da2e3fcfc0bbdbb6c721e5789"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/README.txt",
+    "bytes": 7173,
+    "sha256": "f898d6f8069eb7a85c78c2133046d330983949752698663f682fdc02430cde64"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/code/assemble_packet.py",
+    "bytes": 2161,
+    "sha256": "104ce044ea26c0b463c13cef4aee51e95af82ddf1d1d57ba7d76849124259080"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/code/check_audio.py",
+    "bytes": 2938,
+    "sha256": "c3b299162c12dccb342cd271e78ca3d1bb1fee3739309aeb908a414f66254c76"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/code/render_batch.py",
+    "bytes": 838,
+    "sha256": "b07accc55e49982725ebd1c374150c3c63985d9a3d2eb56616ff87828a7ed7dc"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/code/validate_and_package.py",
+    "bytes": 7064,
+    "sha256": "cf5cd790476c60fc7964765482df791c06d6cd6d87da3c7255f0d62e7a9e2a37"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/code/workshop.py",
+    "bytes": 23322,
+    "sha256": "7874a63d394421f642cd0ba0d218af1c6b86a44fcb110fe0e56779c0008541f0"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/code/workshop_060.py",
+    "bytes": 23382,
+    "sha256": "79ca439129e24fc31a916d5f403e02ec5b04a9c37f019722c6066b2306aebcef"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/lyrics/complete_v1/02_God_Rest_Ye_Merry__GentleRAM.txt",
+    "bytes": 1121,
+    "sha256": "431b91ea5281a3fa3c47c04266cfcc7ef91f28fa1079db8cc309fe84353d8339"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/lyrics/complete_v1/03_We_Wish_You_a_Merry_Git_Commit.txt",
+    "bytes": 961,
+    "sha256": "9804d61234834341cc4ffbdb2b361e2652d5b5704e82f58b381a09f3212be1d1"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/lyrics/complete_v1/04_Hark__The_Herald_Agents_Sing.txt",
+    "bytes": 1171,
+    "sha256": "deaed409a8cb30e11214f8dce01a49085a3b542903a34f7c7f13188fce090490"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/lyrics/complete_v1/05_O_Llama__Ye_Faithful.txt",
+    "bytes": 903,
+    "sha256": "9d25cfb814ae546ff114110b0ee9f8304727d49a1f6b82b07c26b06a586260ac"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/lyrics/complete_v1/06_The_Twelve_Days_of_Debugging.txt",
+    "bytes": 2735,
+    "sha256": "df5b325d645b96bc07999a45ff6308b03d77a91cc59c6cd1c7794564d0acfbb1"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/reports/059_Validation.json",
+    "bytes": 11540,
+    "sha256": "c249064a7830019d0631ea8460be15325dd5763b3f2e18211a47ca8099f9c5ca"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/requirements.txt",
+    "bytes": 31,
+    "sha256": "b3ca2adde5fb4cec4bc84b0cdabe4a059679b525276646fc18d41c8c28594e36"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/01_Carol_of_the_Bits_BRIEF.txt",
+    "bytes": 567,
+    "sha256": "54392b355d249b4fa5bbe13305776b42cc31db60b34f611104be8032b1fe695c"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/01_Carol_of_the_Bits_notes.csv",
+    "bytes": 43309,
+    "sha256": "24afe6c389a3575610317f7a708309be79d0eeaff2f1ef68c954e2d9d223d226"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/02_God_Rest_Ye_Merry__GentleRAM.musicxml",
+    "bytes": 25924,
+    "sha256": "fe3353334c4f96c2520a881a23399b7e32b7508403e4485b7cef8025c36013a1"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/02_God_Rest_Ye_Merry__GentleRAM_BRIEF.txt",
+    "bytes": 1898,
+    "sha256": "8ef5243758dee6036f666cda538c73a98f740d390ca603c95ee76515856bf48f"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/02_God_Rest_Ye_Merry__GentleRAM_notes.csv",
+    "bytes": 34366,
+    "sha256": "cf4429686725fb87d7ee73d11011e7ff6a4a0d28ab9e1315fdf838591baff68c"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/03_We_Wish_You_a_Merry_Git_Commit.musicxml",
+    "bytes": 23750,
+    "sha256": "116422fd33c2d34220fb989b8fbb0ed7d7735df6ada92488a19d733007fe2f14"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/03_We_Wish_You_a_Merry_Git_Commit_BRIEF.txt",
+    "bytes": 1668,
+    "sha256": "ee5618dd477ef7426f5509b8f9ec14c3e6dd2b04dd76788234098197f79a37d1"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/03_We_Wish_You_a_Merry_Git_Commit_notes.csv",
+    "bytes": 24283,
+    "sha256": "7168b464fc6ffb4c6c6de6045cb29765742cc7f10dfa2f282d4230ebe64df15c"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/04_Hark__The_Herald_Agents_Sing.musicxml",
+    "bytes": 27575,
+    "sha256": "08e755ac37834c91c1ca07f32a74b95e17fb19157f652067a1dfb94315b39dcb"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/04_Hark__The_Herald_Agents_Sing_BRIEF.txt",
+    "bytes": 2009,
+    "sha256": "4473b6c3816c8c0237d1f1a7de6482c76aeeecb217048bb76643ede8fe9f1d31"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/04_Hark__The_Herald_Agents_Sing_notes.csv",
+    "bytes": 35914,
+    "sha256": "40d74a477709652496b2f4c767ad1dbdd21f7134ccc2a4ac173bfacb1627dcfa"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/05_O_Llama__Ye_Faithful.musicxml",
+    "bytes": 27776,
+    "sha256": "fe916483627507c5fa4db4662626c8e95bf2b7ebe6ed660ebcb8c1d2cc79b66e"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/05_O_Llama__Ye_Faithful_BRIEF.txt",
+    "bytes": 1672,
+    "sha256": "ff3beda182c9bcf8c802bd928d6a86fdf254f09e89752e66d19dcb433cd6703c"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/05_O_Llama__Ye_Faithful_notes.csv",
+    "bytes": 34421,
+    "sha256": "8c4f7fb7d4d7eb2366c21de490525b34c8726f469e8ee3c36bd194114c6db2b6"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/06_The_Twelve_Days_of_Debugging.musicxml",
+    "bytes": 73700,
+    "sha256": "83c3e9973031b99b73a27cb447be0240814cca152647ce93c0674e355d3c9806"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/06_The_Twelve_Days_of_Debugging_BRIEF.txt",
+    "bytes": 4895,
+    "sha256": "c587ec1f2cd5c15863841c3ed9dd07b60dac23c3bb9ba36035ba5e20f0f68e67"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/06_The_Twelve_Days_of_Debugging_notes.csv",
+    "bytes": 74426,
+    "sha256": "005b5287e0c5e8e155da9d018796909abd57e763dd147f05a551835149533cee"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/07_Deck_the_Halls_with_Motherboards_BRIEF.txt",
+    "bytes": 806,
+    "sha256": "b193e486d889f14b3a3a437fb580adfaf3aa05368f4014291c44da8a9d071ad0"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/07_Deck_the_Halls_with_Motherboards_notes.csv",
+    "bytes": 29129,
+    "sha256": "d7884c5e4fb10e059407a5364fb3fea9eacd8d9985c5634cbbaf4599470da925"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/08_O_Christmas_Tree__O_PCB_BRIEF.txt",
+    "bytes": 1217,
+    "sha256": "8d41c00b2a2d79f1139dd02d433d2d8ada9d3226b7e76df94810b1cde7589952"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/08_O_Christmas_Tree__O_PCB_notes.csv",
+    "bytes": 35198,
+    "sha256": "36ceca4c245a9ef26b90b19eace76fc8237912591de038668141d8c27161b033"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/09_Inspa_s_Midnight_Boot_BRIEF.txt",
+    "bytes": 513,
+    "sha256": "7ec280feda26e6cf5c48cf3228bb7f044eaf126cb86dbd1298f295a9e3f5cde9"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/09_Inspa_s_Midnight_Boot_notes.csv",
+    "bytes": 19179,
+    "sha256": "de7cfce5ead1a397cd7faf50d74e538aab195134eb688d3dbf3c67006da77175"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/10_Waltz_of_the_Winter_Circuits_BRIEF.txt",
+    "bytes": 519,
+    "sha256": "662bed51b368a8469f64177ee391ff9b05836c9bc48c32ad16058acc9f84e406"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/10_Waltz_of_the_Winter_Circuits_notes.csv",
+    "bytes": 15548,
+    "sha256": "2d301f2e91e80bfff4d373202e7a3c2a16c702bf94649ce6937ffa590dbb1dd5"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/11_Silent_Night__Server_Bright___Voice017_grid_backing_BRIEF.txt",
+    "bytes": 1380,
+    "sha256": "5f8b5f084c4fd58448beabc5f59637e8586f98c78955fa2e7d4ac2257a069a89"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/11_Silent_Night__Server_Bright___Voice017_grid_backing_notes.csv",
+    "bytes": 4336,
+    "sha256": "385c8d6faea6762463b3f13b13d7ce47ec0a1baf256c840e28da887d17388a36"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/exports_final_001/score_validation.json",
+    "bytes": 1963,
+    "sha256": "e3388138b72d774e788f2b637e338323e1524ff290e90efc8ed5e4580f25003f"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/01_Carol_of_the_Bits.json",
+    "bytes": 107449,
+    "sha256": "3243d249c152cd411426023c1dec46edd9b20350f135efe45f52bebe9fce39cb"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/02_God_Rest_Ye_Merry__GentleRAM.json",
+    "bytes": 155869,
+    "sha256": "9d1c186f89ccd8f33a99a54e436b81b382dee7b9021a9dd1435ab1f3e6f29c2d"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/03_We_Wish_You_a_Merry_Git_Commit.json",
+    "bytes": 119518,
+    "sha256": "08698064e4152956a912b23cae11d1ce76ed69df59ecf51c20f88cb2279020e2"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/04_Hark__The_Herald_Agents_Sing.json",
+    "bytes": 167237,
+    "sha256": "3be7035f103577b69c19a293bf98de43a0a53f6f6217ac93651490ae1452f4de"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/05_O_Llama__Ye_Faithful.json",
+    "bytes": 151059,
+    "sha256": "b4cf86f9b843495c6fcc404e0cb3b942f011d14ec61138674cee13ad09814c0a"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/06_The_Twelve_Days_of_Debugging.json",
+    "bytes": 380410,
+    "sha256": "2549b6cf140344fd867397b6856a676c3d71853deeb65fcc68a154d142b8b6c6"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/07_Deck_the_Halls_with_Motherboards.json",
+    "bytes": 82739,
+    "sha256": "491de807a60dccfe0c5547d6c93b452dde177a2c9cc5ee1efa7b7e9f76c3641d"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/08_O_Christmas_Tree__O_PCB.json",
+    "bytes": 100465,
+    "sha256": "3a058c5c126d6e077d7ef0e6156840c40c1af6dba6a885935584454c975d3e22"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/09_Inspa_s_Midnight_Boot.json",
+    "bytes": 55130,
+    "sha256": "181393178b4d5a98aefc271bab56e901375699812882be404dfa6822f8cac11f"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/10_Waltz_of_the_Winter_Circuits.json",
+    "bytes": 45373,
+    "sha256": "7e518b7366622af5396b82bbde6d5fb8b545db11fe19579c733fbb6e6b9724eb"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/scores/final_packet_001/11_Silent_Night__Server_Bright___Voice017_grid_backing.json",
+    "bytes": 15592,
+    "sha256": "b5dc446a842a714a81949300d396d57b1d2a660258126632b839fcfa7f3528e9"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/sources/RESEARCH.txt",
+    "bytes": 3920,
+    "sha256": "317407980e48ec7a40c1889b099aec2566aee5e82d97b75bc4e40a9fe348cbef"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/sources/tracklist_directive.md",
+    "bytes": 1722,
+    "sha256": "158e5ecb98cc6622607369bd5bf331ee1c6542eb49aa2154874d872a7a039453"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/sources/voice017_archive_manifest.json",
+    "bytes": 4585,
+    "sha256": "15234a22f9b5e32f49d215ea048dca2b7f8ab06d41d14680b8b48994f10f7d58"
+  },
+  {
+    "path": "engineering/Jellybean/workshop/059_v1/sources/voice017_timing.json",
+    "bytes": 46965,
+    "sha256": "2275250370d72823998b158695777d1c28d420b1a149b59f029787181a1cd68b"
+  }
+]

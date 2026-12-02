@@ -1,0 +1,36 @@
+We Wish You a Merry Git Commit
+Original computer-themed adaptation by Jellybean for Oakleigh. DRAFT — NOT APPROVED.
+Traditional melody; new lyrics. Chatling is proposed lead vocalist.
+
+
+VERSE 1
+We wish you a merry commit
+We wish you a merry commit
+We wish you a merry commit
+And a bugfree New Year
+Good branches we bring
+To you and your kin
+We wish you a merry commit
+And a bugfree New Year
+
+VERSE 2
+Now bring us some figgy plugins
+Now bring us some figgy plugins
+Now bring us some figgy plugins
+With a cup of good cheer
+Good branches we bring
+To you and your kin
+We wish you a merry commit
+And a bugfree New Year
+
+VERSE 3
+We won't push a broken build out
+We won't push a broken build out
+We won't push a broken build out
+When the green checks appear
+Good branches we bring
+To you and your kin
+We wish you a merry commit
+And a bugfree New Year
+
+Pronunciation: {"commit": "COM-mit: Git noun, first syllable stressed", "plugins": "PLUG-ins", "figgy": "FIG-gy"}

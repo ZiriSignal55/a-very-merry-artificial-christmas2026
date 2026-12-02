@@ -1,0 +1,16 @@
+Carol of the Bits
+DRAFT 059: independent listening review pending.
+Inspa (bonus instrumental artist)
+G minor; 3/4; quarter=156
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+3902769 total frames; 81.307688 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    0.000–    9.231  Wake: single copper bell
+    9.231–   27.692  Clock lattice
+   27.692–   46.154  Winter bus
+   46.154–   64.615  Crystal summit
+   64.615–   73.846  Power-down coda
+
+{}

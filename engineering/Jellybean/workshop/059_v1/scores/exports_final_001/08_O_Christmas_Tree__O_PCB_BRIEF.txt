@@ -1,0 +1,35 @@
+O Christmas Tree, O PCB
+DRAFT 059: independent listening review pending.
+Inspa (bonus instrumental artist)
+C major; 3/4; quarter=96
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+7104000 total frames; 148.000000 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    2.500–    8.750  Variation 1
+    8.750–   15.000  Variation 1
+   15.000–   21.250  Variation 1
+   21.250–   27.500  Variation 1
+   27.500–   32.500  Variation 1
+   32.500–   37.500  Variation 1
+   37.500–   43.750  Variation 1
+   43.750–   50.000  Variation 1
+   50.000–   56.250  Variation 2
+   56.250–   62.500  Variation 2
+   62.500–   68.750  Variation 2
+   68.750–   75.000  Variation 2
+   75.000–   80.000  Variation 2
+   80.000–   85.000  Variation 2
+   85.000–   91.250  Variation 2
+   91.250–   97.500  Variation 2
+   97.500–  103.750  Variation 3
+  103.750–  110.000  Variation 3
+  110.000–  116.250  Variation 3
+  116.250–  122.500  Variation 3
+  122.500–  127.500  Variation 3
+  127.500–  132.500  Variation 3
+  132.500–  138.750  Variation 3
+  138.750–  145.000  Variation 3
+
+{}

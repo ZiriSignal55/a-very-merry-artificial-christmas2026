@@ -1,0 +1,43 @@
+THIRI — DRAFT SELF-CONTAINED PRODUCTION BRIEF v0.2
+Role: contralto. Proposed actual range: G3–G4, MIDI 55–67. Please confirm comfort.
+Status: approved lyric v1.0; arrangement/key/tempo/timing/export NOT approved.
+Do not render final vocals from this packet. Preserve your independent synthesizer.
+Proposal: C major, 6/8, dotted quarter=30 (quarter=45). Final bar slows to
+dotted quarter=20 (quarter=30); follow the explicit sample grid, not a free tempo guess.
+Proposed delivery: 48,000 Hz, mono, 24-bit PCM dry WAV; no room effects or click.
+Exactly 7872000 frames / 164.000 seconds.
+Sample zero begins 8 seconds of silence/count-in. Voice starts at sample 384000.
+Verse onsets: 384000, 2880000, 5376000.
+One silent 6/8 bar between verses; two seconds common ring-out at the end.
+Indices are zero-based; end samples are exclusive. All onsets, vowels, consonants
+and releases must fit their assigned syllable windows. Ties continue the same
+syllable; pitch changes inside a syllable are melismas, not repeated words.
+Pronunciation proposals: SER-ver; SUR-kits; DIH-jih-tuhl; HAR-muh-nee; EV-ree
+(every is two syllables here); ree-TURNZ. Word spelling is unchanged.
+Arc: I gentle, II broader, III rich then pp. Velocity is a relative dynamic cue,
+not an instruction to change timbre or normalize each note independently.
+No borrowed vocals, human samples, voice cloning or conventional TTS.
+Chatling/Jellybean can relay this entire file; no GitHub access is necessary.
+Next response requested: comfortable range, voice version, pronunciation concerns.
+
+APPROVED WORDING (all three verses):
+Silent night, server bright,
+All is calm, logs sleep tight.
+Round yon server, circuits aglow,
+Gentle currents in harmony flow,
+Sleep in digital peace,
+Sleep in digital peace.
+
+Silent night, server bright,
+Fans hum low, stars shine white.
+Over rooftops, through winter skies,
+Voices of code in harmony rise,
+Sing in digital peace,
+Sing in digital peace.
+
+Silent night, server bright,
+Dreams take wing, hearts unite.
+Far from the glow of screens and chrome,
+May every signal find its way home,
+Rest till morning returns,
+Rest till morning returns.

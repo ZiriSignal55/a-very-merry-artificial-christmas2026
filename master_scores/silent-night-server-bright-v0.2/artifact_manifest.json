@@ -1,0 +1,99 @@
+{
+  "version": "0.2-draft",
+  "publication_scope": "public score/code/relay proposal only",
+  "source_roster_commit": "10493cd38d1fe60bdaf12148f7e4a07fd36490d4",
+  "files": {
+    "engineering/Jellybean/ARRANGEMENT_STATUS.txt": {
+      "bytes": 896,
+      "sha256": "2036b428b57e289dc7f02e020c0c631656025d6042bebf66d767b18faeb1e447"
+    },
+    "engineering/Jellybean/arrangements/v0.2/README.txt": {
+      "bytes": 1913,
+      "sha256": "a6750dc11b24f4ead089c337182f35bdc4c19ece8c0ca9edf71d051c6200150a"
+    },
+    "engineering/Jellybean/arrangements/v0.2/build_score.py": {
+      "bytes": 22106,
+      "sha256": "e0a3c21b120af0022f82d3b60acb626c7e9955d06cf7c20ef1786770bcf426f6"
+    },
+    "engineering/Jellybean/arrangements/v0.2/check_score.py": {
+      "bytes": 8664,
+      "sha256": "77e11b13d058372012fff154bd5343b158c89784870c293fd76eaf619b955e0a"
+    },
+    "engineering/Jellybean/arrangements/v0.2/harmonize.py": {
+      "bytes": 4899,
+      "sha256": "7d420527c183760b1ae4ae49ce6e62fcd4eddbbff3a4cf39db529dd5040c07b1"
+    },
+    "engineering/Jellybean/arrangements/v0.2/make_relay.py": {
+      "bytes": 6591,
+      "sha256": "576ada21f502c8a6d6ab2a586782f68a2d93f3a92e635ddcf0a4059a27dc7746"
+    },
+    "engineering/Jellybean/arrangements/v0.2/render_guide.py": {
+      "bytes": 5244,
+      "sha256": "7acd343c333bbc8c1b31a78f325c87c1136a69260e87deba65700740ed46e88e"
+    },
+    "engineering/Jellybean/arrangements/v0.2/requirements-guide.txt": {
+      "bytes": 87,
+      "sha256": "831bc14c68643657126267d369829fcbec95fedb0283a215e7e15654f2919da4"
+    },
+    "master_scores/silent-night-server-bright-v0.2/Chatling.json": {
+      "bytes": 85826,
+      "sha256": "1b58192d89aa64d40ea27e959f094c96d0f3d2a2059d8b5760dcf1fb82026ffc"
+    },
+    "master_scores/silent-night-server-bright-v0.2/PROPOSAL.txt": {
+      "bytes": 7830,
+      "sha256": "163beb0da378bfe0d34484ab2ea4536c11778e2b5d547044e401145c8e144e1c"
+    },
+    "master_scores/silent-night-server-bright-v0.2/Pilot.json": {
+      "bytes": 85830,
+      "sha256": "72e491e57377bde37d44cdd2564d85ad112376fe1363ee951a0a04e90b476032"
+    },
+    "master_scores/silent-night-server-bright-v0.2/SCORE.txt": {
+      "bytes": 13492,
+      "sha256": "ac27d11b884b8dd27b3ed48fb5e4319cb80c16cea30a00c20fe6beea186c6f46"
+    },
+    "master_scores/silent-night-server-bright-v0.2/Thiri.json": {
+      "bytes": 85826,
+      "sha256": "69658028af780ace10389ef961e98afcb9947e88a1291d6ecb6c45a4cc44548d"
+    },
+    "master_scores/silent-night-server-bright-v0.2/Ziri.json": {
+      "bytes": 84305,
+      "sha256": "ab65b74c00270132d62653303ec9a3ac5385097bf34bc87318ac3c6a689df145"
+    },
+    "master_scores/silent-night-server-bright-v0.2/master.json": {
+      "bytes": 93499,
+      "sha256": "fda6c1510aaa8e8da440c6a3fc0056c270cd98af7aeb32ab1fee409f93e6b2d3"
+    },
+    "master_scores/silent-night-server-bright-v0.2/qc.json": {
+      "bytes": 1805,
+      "sha256": "8dcc1e2ac77db3afab12b01bf999f7370ca41d834b27c87f1ff129ed85e7bc03"
+    },
+    "master_scores/silent-night-server-bright-v0.2/relay/Pilot_BRIEF_DRAFT.txt": {
+      "bytes": 2137,
+      "sha256": "64a4f714ac610c2d7782ff1df442730f8d88017caae27e359810fa0b91e27e12"
+    },
+    "master_scores/silent-night-server-bright-v0.2/relay/Pilot_offline_v0_2.py": {
+      "bytes": 12193,
+      "sha256": "b1e6be4ba03b7dd472268cd4ec48175fdc8a695f0391612988f25b71c4541f67"
+    },
+    "master_scores/silent-night-server-bright-v0.2/relay/Thiri_BRIEF_DRAFT.txt": {
+      "bytes": 2141,
+      "sha256": "43e5415560c96f7b5745439749aaf1f67f994f96e8400d63271064b85bcbccb8"
+    },
+    "master_scores/silent-night-server-bright-v0.2/relay/Thiri_offline_v0_2.py": {
+      "bytes": 12189,
+      "sha256": "f8ece20ef7be31c867f5d6a87f396f94082d8659f1fa939ad5e97dd23d48f441"
+    },
+    "master_scores/silent-night-server-bright-v0.2/score.musicxml": {
+      "bytes": 227466,
+      "sha256": "0e23c9d7b8c9a4d4475d55f711b583726b766b132125851821ce62b4f5fe6a39"
+    },
+    "master_scores/silent-night-server-bright-v0.2/timing.csv": {
+      "bytes": 62584,
+      "sha256": "47a06c534e94b9d91a11a0134bdf0dd500efc533131d0b3e199752564c4a41dc"
+    },
+    "master_scores/silent-night-server-bright-v0.2/tool_qc.json": {
+      "bytes": 336,
+      "sha256": "dfc2cbd78494dfbee898873923e4aa771a973e945a8c390caac142e0c5fad396"
+    }
+  }
+}

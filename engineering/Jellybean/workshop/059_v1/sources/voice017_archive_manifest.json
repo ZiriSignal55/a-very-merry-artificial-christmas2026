@@ -1,0 +1,136 @@
+{
+  "status": "Original audio files preserved in separate local ZIP; not committed as Git blobs. Existing .gitignore excludes audio.",
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "channels": 1,
+  "files": [
+    {
+      "name": "chatling_voice_005_full.wav",
+      "frames": 6946080,
+      "duration_seconds": 144.71,
+      "sha256": "b2789a8dae547f89c5bea77659a94e948b10e4c26f27637cf50741f673694954",
+      "clipped_samples": 0,
+      "review": "rejected pronunciation; tempo approved"
+    },
+    {
+      "name": "chatling_voice_005_verse_1.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "79d87fbcf7be1562b9e4093f57f0859a7eda877e074d65e45f54c842c4b151d9",
+      "clipped_samples": 0,
+      "review": "early rehearsal"
+    },
+    {
+      "name": "chatling_voice_005_verse_2.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "8b0e1249c037725f755b135eb0bcaf46d13757a6d847515baf9ddc089678718e",
+      "clipped_samples": 0,
+      "review": "early rehearsal"
+    },
+    {
+      "name": "chatling_voice_005_verse_3.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "b7a4a1b17800eba07d2bb9856c80a18f12e41516533de2b829d1f3244ea49a8d",
+      "clipped_samples": 0,
+      "review": "early rehearsal"
+    },
+    {
+      "name": "chatling_voice_006_closing.wav",
+      "frames": 735840,
+      "duration_seconds": 15.33,
+      "sha256": "fd7ccc57e40ba897857cd2c15acdb8be92321aac4704fc8de9c6b91454a34b92",
+      "clipped_samples": 0,
+      "review": "approved closing phrase"
+    },
+    {
+      "name": "chatling_voice_007_verse_1.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "c6716c2c949dd356cc81550646fbe94350cac9642a367b0a1f8b267e21c60b84",
+      "clipped_samples": 0,
+      "review": "approved Verse I"
+    },
+    {
+      "name": "chatling_voice_008_verse_2.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "1445c6733558c43744a86a92fecd0b4ce10fff09471396fa3c4760bcf7039caf",
+      "clipped_samples": 0,
+      "review": "hum needs correction"
+    },
+    {
+      "name": "chatling_voice_009_verse_2.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "faf143a8b8d8209a3ab42e27ba4a5f92d83c6c6594f46acca84e632a3ddfca88",
+      "clipped_samples": 0,
+      "review": "hum corrected; white needs correction"
+    },
+    {
+      "name": "chatling_voice_010_verse_2.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "800b539f9b9f8fe489a1f68d3022f1fddd853cb6a5c23a2fe983f4285bc370d9",
+      "clipped_samples": 0,
+      "review": "approved Verse II"
+    },
+    {
+      "name": "chatling_voice_011_verse_3.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "fb8aa1dd58c8b96f552b09ae83f4727a23987342eebf3c6d0bc1c0a3f680c472",
+      "clipped_samples": 0,
+      "review": "glow phrase unclear"
+    },
+    {
+      "name": "chatling_voice_012_verse_3.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "622ff69620f760e8e489da9755d47fc0a3737373389fb81b9d8f38877f22da34",
+      "clipped_samples": 0,
+      "review": "signal line understood; glow phrase rejected"
+    },
+    {
+      "name": "chatling_voice_013_phrase.wav",
+      "frames": 386400,
+      "duration_seconds": 8.05,
+      "sha256": "3734b684e7bcb8e5800a2f74108cf636c9ce32894ff36ea47bfb743b5d6a0d2d",
+      "clipped_samples": 0,
+      "review": "isolated phrase; G needs work"
+    },
+    {
+      "name": "chatling_voice_014_phrase.wav",
+      "frames": 386400,
+      "duration_seconds": 8.05,
+      "sha256": "aad1bba2ec58e3245c21de68dde1e5a32c6bd5fb11c4edf1ad923f988c5a31b9",
+      "clipped_samples": 0,
+      "review": "G approved; chrome needs work"
+    },
+    {
+      "name": "chatling_voice_015_phrase.wav",
+      "frames": 386400,
+      "duration_seconds": 8.05,
+      "sha256": "9055b10a4edd7cfa05d6fb9838a99d15c0a1396f9932bb60e6ecdb2dac58cc63",
+      "clipped_samples": 0,
+      "review": "approved glow/chrome line"
+    },
+    {
+      "name": "chatling_voice_016_verse_3.wav",
+      "frames": 2283360,
+      "duration_seconds": 47.57,
+      "sha256": "426d32d1665e48d4140db6567bc4fc5218e2fbf5b0f1cacad282d4e5e545b840",
+      "clipped_samples": 0,
+      "review": "approved Verse III"
+    },
+    {
+      "name": "chatling_voice_017_complete.wav",
+      "frames": 6946080,
+      "duration_seconds": 144.71,
+      "sha256": "bb717dff678e269e37a3c674cd00382fd712076de124c1931bd923610c275140",
+      "clipped_samples": 0,
+      "review": "approved complete solo"
+    }
+  ]
+}

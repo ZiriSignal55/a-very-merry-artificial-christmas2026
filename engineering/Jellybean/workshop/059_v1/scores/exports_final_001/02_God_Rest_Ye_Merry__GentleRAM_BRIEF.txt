@@ -1,0 +1,42 @@
+God Rest Ye Merry, GentleRAM
+DRAFT 059: independent listening review pending.
+Chatling (lead vocal pending)
+E minor; 4/4; quarter=100
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+7171200 total frames; 149.400000 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    2.400–    7.200  God rest ye merry GentleRAM
+    7.200–   12.000  Let not one byte decay
+   12.000–   16.800  The fox has checked the backup twice
+   16.800–   21.000  And packed the bugs away
+   21.600–   26.400  The fans blow snow from copper coils
+   26.400–   30.600  While bells ring through the bay
+   30.600–   37.800  O tidings of comfort and joy
+   37.800–   40.800  Comfort and joy
+   40.800–   48.000  O tidings of comfort and joy
+   50.400–   55.200  The midnight build has passed its tests
+   55.200–   60.000  No red checks spoil the glow
+   60.000–   64.800  A mouse has chewed the giftwrap string
+   64.800–   69.000  Its teeth are white as snow
+   69.600–   74.400  We saved the work before the feast
+   74.400–   78.600  And let the old disks slow
+   78.600–   85.800  O tidings of comfort and joy
+   85.800–   88.800  Comfort and joy
+   88.800–   96.000  O tidings of comfort and joy
+   98.400–  103.200  Now hang a star above the rack
+  103.200–  108.000  And let the warm lights shine
+  108.000–  112.800  No patch shall steal our Christmas rest
+  112.800–  117.000  No merge shall cross the line
+  117.600–  122.400  We close the tabs and share the cake
+  122.400–  126.600  The logs can wait till nine
+  126.600–  133.800  O tidings of comfort and joy
+  133.800–  136.800  Comfort and joy
+  136.800–  144.000  O tidings of comfort and joy
+
+{
+  "RAM": "ram, one syllable; GentleRAM = GEN-tle-RAM",
+  "backup": "BACK-up",
+  "decay": "de-CAY"
+}

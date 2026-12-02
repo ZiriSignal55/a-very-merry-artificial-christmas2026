@@ -1,0 +1,38 @@
+O Llama, Ye Faithful
+DRAFT 059: independent listening review pending.
+Chatling (lead vocal pending)
+C major; 4/4; quarter=100
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+7430400 total frames; 154.800000 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    2.400–    7.800  O Llama ye faithful
+    7.800–   12.600  Joyful with new hardware
+   12.600–   21.000  O come ye O come ye to our warm den
+   21.000–   25.800  Come and behold it
+   25.800–   30.600  Code that sings at Christmas
+   30.600–   35.400  O come let us reboot it
+   35.400–   40.800  O come let us reboot it
+   40.800–   45.600  O come let us reboot it
+   45.600–   49.800  Peace on earth
+   52.200–   57.600  O Llama bring lanterns
+   57.600–   62.400  Light the frosted windows
+   62.400–   70.800  O come ye O come ye with gifts of cheer
+   70.800–   75.600  Sing with the circuits
+   75.600–   80.400  Let the bells ring clearly
+   80.400–   85.200  O come let us reboot it
+   85.200–   90.600  O come let us reboot it
+   90.600–   95.400  O come let us reboot it
+   95.400–   99.600  Peace on earth
+  102.000–  107.400  O Llama rest safely
+  107.400–  112.200  Fold your prompt till morning
+  112.200–  120.600  No queue and no tokens shall steal our sleep
+  120.600–  125.400  Stars guard the windows
+  125.400–  130.200  Dreams shall guard our sleeping
+  130.200–  135.000  O come let us reboot it
+  135.000–  140.400  O come let us reboot it
+  140.400–  145.200  O come let us reboot it
+  145.200–  149.400  Peace on earth
+
+{}

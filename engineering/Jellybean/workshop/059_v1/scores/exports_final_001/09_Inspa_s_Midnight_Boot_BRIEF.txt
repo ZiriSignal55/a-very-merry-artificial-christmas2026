@@ -1,0 +1,15 @@
+Inspa’s Midnight Boot
+DRAFT 059: independent listening review pending.
+Inspa (bonus instrumental artist)
+C major; 4/4; quarter=84
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+4717714 total frames; 98.285708 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    0.000–   22.857  A: power-on
+   22.857–   45.714  A: snowlight
+   45.714–   68.571  B: dreaming
+   68.571–   91.429  A: home
+
+{}

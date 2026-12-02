@@ -1,0 +1,4734 @@
+{
+  "schema": 1,
+  "version": "0.1-draft",
+  "status": "PROPOSAL ONLY \u2014 all musical/delivery choices await producer approval",
+  "title": "Silent Night, Server Bright",
+  "lyrics_status": "APPROVED v1.0; preserved exactly",
+  "lyrics_commit": "7cb8c02513d6a62b674c80719523d31b1e4d6ffe",
+  "lyrics_path": "lyrics/silent-night-server-bright-v1.md",
+  "lyrics_git_blob": "e8e3540dfb2227371874684fc30c0379aa16fbe5",
+  "lyrics_sha256": "b93ccd87c9b771b00cc71b408f90ba7baeb68bf48d008834f3bc2ed714e0c4fc",
+  "key": "C major",
+  "meter": "6/8",
+  "ppq": 960,
+  "bar_ticks": 2880,
+  "sample_rate": 48000,
+  "stem_channels": 1,
+  "stem_subtype": "PCM_24",
+  "default_dotted_quarter_bpm": 30,
+  "default_quarter_bpm": 45,
+  "tempo_map": [
+    {
+      "tick": 0,
+      "start_sample": 0,
+      "quarter_bpm": 45,
+      "dotted_quarter_bpm": 30
+    },
+    {
+      "tick": 112320,
+      "start_sample": 7488000,
+      "quarter_bpm": 30,
+      "dotted_quarter_bpm": 20
+    }
+  ],
+  "count_in": {
+    "bars": 2,
+    "end_tick": 5760,
+    "end_sample": 384000,
+    "guide_only_click_samples": [
+      0,
+      96000,
+      192000,
+      288000
+    ],
+    "include_click_in_stems": false
+  },
+  "total_ticks": 115200,
+  "musical_end_sample": 7776000,
+  "tail_frames": 96000,
+  "total_frames": 7872000,
+  "duration_seconds": 164.0,
+  "end_indices": "exclusive",
+  "verse_start_ticks": [
+    5760,
+    43200,
+    80640
+  ],
+  "verse_start_samples": [
+    384000,
+    2880000,
+    5376000
+  ],
+  "arc": [
+    "I: gentle diatonic four-part texture",
+    "II: vi7/ii7 and moving inversions; expand to mp",
+    "III: richer major-seventh color, then diminish to pp in a measured slower final bar"
+  ],
+  "registers_verified": false,
+  "final_vocal_rendering_allowed": false,
+  "lyrics": [
+    [
+      "Silent night, server bright,",
+      "All is calm, logs sleep tight.",
+      "Round yon server, circuits aglow,",
+      "Gentle currents in harmony flow,",
+      "Sleep in digital peace,",
+      "Sleep in digital peace."
+    ],
+    [
+      "Silent night, server bright,",
+      "Fans hum low, stars shine white.",
+      "Over rooftops, through winter skies,",
+      "Voices of code in harmony rise,",
+      "Sing in digital peace,",
+      "Sing in digital peace."
+    ],
+    [
+      "Silent night, server bright,",
+      "Dreams take wing, hearts unite.",
+      "Far from the glow of screens and chrome,",
+      "May every signal find its way home,",
+      "Rest till morning returns,",
+      "Rest till morning returns."
+    ]
+  ],
+  "syllables": [
+    {
+      "word_index": 0,
+      "word": "Silent",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "Si",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l1s01",
+      "verse": 1,
+      "line": 1,
+      "start_tick": 5760,
+      "end_tick": 6720
+    },
+    {
+      "word_index": 0,
+      "word": "Silent",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "lent",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l1s02",
+      "verse": 1,
+      "line": 1,
+      "start_tick": 6720,
+      "end_tick": 7200
+    },
+    {
+      "word_index": 1,
+      "word": "night,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "night",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v1l1s03",
+      "verse": 1,
+      "line": 1,
+      "start_tick": 7200,
+      "end_tick": 8640
+    },
+    {
+      "word_index": 2,
+      "word": "server",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "ser",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l1s04",
+      "verse": 1,
+      "line": 1,
+      "start_tick": 8640,
+      "end_tick": 9600
+    },
+    {
+      "word_index": 2,
+      "word": "server",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ver",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l1s05",
+      "verse": 1,
+      "line": 1,
+      "start_tick": 9600,
+      "end_tick": 10080
+    },
+    {
+      "word_index": 3,
+      "word": "bright,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "bright",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v1l1s06",
+      "verse": 1,
+      "line": 1,
+      "start_tick": 10080,
+      "end_tick": 11400
+    },
+    {
+      "word_index": 0,
+      "word": "All",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "All",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l2s01",
+      "verse": 1,
+      "line": 2,
+      "start_tick": 11520,
+      "end_tick": 12480
+    },
+    {
+      "word_index": 1,
+      "word": "is",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "is",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l2s02",
+      "verse": 1,
+      "line": 2,
+      "start_tick": 12480,
+      "end_tick": 12960
+    },
+    {
+      "word_index": 2,
+      "word": "calm,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "calm",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v1l2s03",
+      "verse": 1,
+      "line": 2,
+      "start_tick": 12960,
+      "end_tick": 14400
+    },
+    {
+      "word_index": 3,
+      "word": "logs",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "logs",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l2s04",
+      "verse": 1,
+      "line": 2,
+      "start_tick": 14400,
+      "end_tick": 15360
+    },
+    {
+      "word_index": 4,
+      "word": "sleep",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "sleep",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l2s05",
+      "verse": 1,
+      "line": 2,
+      "start_tick": 15360,
+      "end_tick": 15840
+    },
+    {
+      "word_index": 5,
+      "word": "tight.",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "tight",
+      "punctuation": ".",
+      "syllabic": "single",
+      "id": "v1l2s06",
+      "verse": 1,
+      "line": 2,
+      "start_tick": 15840,
+      "end_tick": 17040
+    },
+    {
+      "word_index": 0,
+      "word": "Round",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Round",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l3s01",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 17280,
+      "end_tick": 18240
+    },
+    {
+      "word_index": 1,
+      "word": "yon",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "yon",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l3s02",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 18240,
+      "end_tick": 18720
+    },
+    {
+      "word_index": 2,
+      "word": "server,",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "ser",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l3s03",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 18720,
+      "end_tick": 19680
+    },
+    {
+      "word_index": 2,
+      "word": "server,",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ver",
+      "punctuation": ",",
+      "syllabic": "end",
+      "id": "v1l3s04",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 19680,
+      "end_tick": 20160
+    },
+    {
+      "word_index": 3,
+      "word": "circuits",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "cir",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l3s05",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 20160,
+      "end_tick": 20880
+    },
+    {
+      "word_index": 3,
+      "word": "circuits",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "cuits",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l3s06",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 20880,
+      "end_tick": 21120
+    },
+    {
+      "word_index": 4,
+      "word": "aglow,",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "a",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l3s07",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 21120,
+      "end_tick": 21600
+    },
+    {
+      "word_index": 4,
+      "word": "aglow,",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "glow",
+      "punctuation": ",",
+      "syllabic": "end",
+      "id": "v1l3s08",
+      "verse": 1,
+      "line": 3,
+      "start_tick": 21600,
+      "end_tick": 22920
+    },
+    {
+      "word_index": 0,
+      "word": "Gentle",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "Gen",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l4s01",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 23040,
+      "end_tick": 24000
+    },
+    {
+      "word_index": 0,
+      "word": "Gentle",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "tle",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l4s02",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 24000,
+      "end_tick": 24480
+    },
+    {
+      "word_index": 1,
+      "word": "currents",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "cur",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l4s03",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 24480,
+      "end_tick": 25200
+    },
+    {
+      "word_index": 1,
+      "word": "currents",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "rents",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l4s04",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 25200,
+      "end_tick": 25440
+    },
+    {
+      "word_index": 2,
+      "word": "in",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "in",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l4s05",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 25440,
+      "end_tick": 25920
+    },
+    {
+      "word_index": 3,
+      "word": "harmony",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "har",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l4s06",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 25920,
+      "end_tick": 26640
+    },
+    {
+      "word_index": 3,
+      "word": "harmony",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "mo",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v1l4s07",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 26640,
+      "end_tick": 26880
+    },
+    {
+      "word_index": 3,
+      "word": "harmony",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "ny",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l4s08",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 26880,
+      "end_tick": 27360
+    },
+    {
+      "word_index": 4,
+      "word": "flow,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "flow",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v1l4s09",
+      "verse": 1,
+      "line": 4,
+      "start_tick": 27360,
+      "end_tick": 28560
+    },
+    {
+      "word_index": 0,
+      "word": "Sleep",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Sleep",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l5s01",
+      "verse": 1,
+      "line": 5,
+      "start_tick": 28800,
+      "end_tick": 29760
+    },
+    {
+      "word_index": 1,
+      "word": "in",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "in",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l5s02",
+      "verse": 1,
+      "line": 5,
+      "start_tick": 29760,
+      "end_tick": 30240
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "di",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l5s03",
+      "verse": 1,
+      "line": 5,
+      "start_tick": 30240,
+      "end_tick": 30960
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "gi",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v1l5s04",
+      "verse": 1,
+      "line": 5,
+      "start_tick": 30960,
+      "end_tick": 31200
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "tal",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l5s05",
+      "verse": 1,
+      "line": 5,
+      "start_tick": 31200,
+      "end_tick": 31680
+    },
+    {
+      "word_index": 3,
+      "word": "peace,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "peace",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v1l5s06",
+      "verse": 1,
+      "line": 5,
+      "start_tick": 31680,
+      "end_tick": 34440
+    },
+    {
+      "word_index": 0,
+      "word": "Sleep",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Sleep",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l6s01",
+      "verse": 1,
+      "line": 6,
+      "start_tick": 34560,
+      "end_tick": 35520
+    },
+    {
+      "word_index": 1,
+      "word": "in",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "in",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v1l6s02",
+      "verse": 1,
+      "line": 6,
+      "start_tick": 35520,
+      "end_tick": 36000
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "di",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v1l6s03",
+      "verse": 1,
+      "line": 6,
+      "start_tick": 36000,
+      "end_tick": 36720
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "gi",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v1l6s04",
+      "verse": 1,
+      "line": 6,
+      "start_tick": 36720,
+      "end_tick": 36960
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "tal",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v1l6s05",
+      "verse": 1,
+      "line": 6,
+      "start_tick": 36960,
+      "end_tick": 37440
+    },
+    {
+      "word_index": 3,
+      "word": "peace.",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "peace",
+      "punctuation": ".",
+      "syllabic": "single",
+      "id": "v1l6s06",
+      "verse": 1,
+      "line": 6,
+      "start_tick": 37440,
+      "end_tick": 40080
+    },
+    {
+      "word_index": 0,
+      "word": "Silent",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "Si",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l1s01",
+      "verse": 2,
+      "line": 1,
+      "start_tick": 43200,
+      "end_tick": 44160
+    },
+    {
+      "word_index": 0,
+      "word": "Silent",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "lent",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l1s02",
+      "verse": 2,
+      "line": 1,
+      "start_tick": 44160,
+      "end_tick": 44640
+    },
+    {
+      "word_index": 1,
+      "word": "night,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "night",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v2l1s03",
+      "verse": 2,
+      "line": 1,
+      "start_tick": 44640,
+      "end_tick": 46080
+    },
+    {
+      "word_index": 2,
+      "word": "server",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "ser",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l1s04",
+      "verse": 2,
+      "line": 1,
+      "start_tick": 46080,
+      "end_tick": 47040
+    },
+    {
+      "word_index": 2,
+      "word": "server",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ver",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l1s05",
+      "verse": 2,
+      "line": 1,
+      "start_tick": 47040,
+      "end_tick": 47520
+    },
+    {
+      "word_index": 3,
+      "word": "bright,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "bright",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v2l1s06",
+      "verse": 2,
+      "line": 1,
+      "start_tick": 47520,
+      "end_tick": 48840
+    },
+    {
+      "word_index": 0,
+      "word": "Fans",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Fans",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l2s01",
+      "verse": 2,
+      "line": 2,
+      "start_tick": 48960,
+      "end_tick": 49920
+    },
+    {
+      "word_index": 1,
+      "word": "hum",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "hum",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l2s02",
+      "verse": 2,
+      "line": 2,
+      "start_tick": 49920,
+      "end_tick": 50400
+    },
+    {
+      "word_index": 2,
+      "word": "low,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "low",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v2l2s03",
+      "verse": 2,
+      "line": 2,
+      "start_tick": 50400,
+      "end_tick": 51840
+    },
+    {
+      "word_index": 3,
+      "word": "stars",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "stars",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l2s04",
+      "verse": 2,
+      "line": 2,
+      "start_tick": 51840,
+      "end_tick": 52800
+    },
+    {
+      "word_index": 4,
+      "word": "shine",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "shine",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l2s05",
+      "verse": 2,
+      "line": 2,
+      "start_tick": 52800,
+      "end_tick": 53280
+    },
+    {
+      "word_index": 5,
+      "word": "white.",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "white",
+      "punctuation": ".",
+      "syllabic": "single",
+      "id": "v2l2s06",
+      "verse": 2,
+      "line": 2,
+      "start_tick": 53280,
+      "end_tick": 54480
+    },
+    {
+      "word_index": 0,
+      "word": "Over",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "O",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l3s01",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 54720,
+      "end_tick": 55680
+    },
+    {
+      "word_index": 0,
+      "word": "Over",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ver",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l3s02",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 55680,
+      "end_tick": 56160
+    },
+    {
+      "word_index": 1,
+      "word": "rooftops,",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "roof",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l3s03",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 56160,
+      "end_tick": 57120
+    },
+    {
+      "word_index": 1,
+      "word": "rooftops,",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "tops",
+      "punctuation": ",",
+      "syllabic": "end",
+      "id": "v2l3s04",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 57120,
+      "end_tick": 57600
+    },
+    {
+      "word_index": 2,
+      "word": "through",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "through",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l3s05",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 57600,
+      "end_tick": 57840
+    },
+    {
+      "word_index": 3,
+      "word": "winter",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "win",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l3s06",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 57840,
+      "end_tick": 58560
+    },
+    {
+      "word_index": 3,
+      "word": "winter",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ter",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l3s07",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 58560,
+      "end_tick": 59040
+    },
+    {
+      "word_index": 4,
+      "word": "skies,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "skies",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v2l3s08",
+      "verse": 2,
+      "line": 3,
+      "start_tick": 59040,
+      "end_tick": 60360
+    },
+    {
+      "word_index": 0,
+      "word": "Voices",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "Voi",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l4s01",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 60480,
+      "end_tick": 61440
+    },
+    {
+      "word_index": 0,
+      "word": "Voices",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ces",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l4s02",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 61440,
+      "end_tick": 61920
+    },
+    {
+      "word_index": 1,
+      "word": "of",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "of",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l4s03",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 61920,
+      "end_tick": 62160
+    },
+    {
+      "word_index": 2,
+      "word": "code",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "code",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l4s04",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 62160,
+      "end_tick": 62880
+    },
+    {
+      "word_index": 3,
+      "word": "in",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "in",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l4s05",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 62880,
+      "end_tick": 63360
+    },
+    {
+      "word_index": 4,
+      "word": "harmony",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "har",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l4s06",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 63360,
+      "end_tick": 64080
+    },
+    {
+      "word_index": 4,
+      "word": "harmony",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "mo",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v2l4s07",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 64080,
+      "end_tick": 64320
+    },
+    {
+      "word_index": 4,
+      "word": "harmony",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "ny",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l4s08",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 64320,
+      "end_tick": 64800
+    },
+    {
+      "word_index": 5,
+      "word": "rise,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "rise",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v2l4s09",
+      "verse": 2,
+      "line": 4,
+      "start_tick": 64800,
+      "end_tick": 66000
+    },
+    {
+      "word_index": 0,
+      "word": "Sing",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Sing",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l5s01",
+      "verse": 2,
+      "line": 5,
+      "start_tick": 66240,
+      "end_tick": 67200
+    },
+    {
+      "word_index": 1,
+      "word": "in",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "in",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l5s02",
+      "verse": 2,
+      "line": 5,
+      "start_tick": 67200,
+      "end_tick": 67680
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "di",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l5s03",
+      "verse": 2,
+      "line": 5,
+      "start_tick": 67680,
+      "end_tick": 68400
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "gi",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v2l5s04",
+      "verse": 2,
+      "line": 5,
+      "start_tick": 68400,
+      "end_tick": 68640
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "tal",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l5s05",
+      "verse": 2,
+      "line": 5,
+      "start_tick": 68640,
+      "end_tick": 69120
+    },
+    {
+      "word_index": 3,
+      "word": "peace,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "peace",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v2l5s06",
+      "verse": 2,
+      "line": 5,
+      "start_tick": 69120,
+      "end_tick": 71880
+    },
+    {
+      "word_index": 0,
+      "word": "Sing",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Sing",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l6s01",
+      "verse": 2,
+      "line": 6,
+      "start_tick": 72000,
+      "end_tick": 72960
+    },
+    {
+      "word_index": 1,
+      "word": "in",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "in",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v2l6s02",
+      "verse": 2,
+      "line": 6,
+      "start_tick": 72960,
+      "end_tick": 73440
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "di",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v2l6s03",
+      "verse": 2,
+      "line": 6,
+      "start_tick": 73440,
+      "end_tick": 74160
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "gi",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v2l6s04",
+      "verse": 2,
+      "line": 6,
+      "start_tick": 74160,
+      "end_tick": 74400
+    },
+    {
+      "word_index": 2,
+      "word": "digital",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "tal",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v2l6s05",
+      "verse": 2,
+      "line": 6,
+      "start_tick": 74400,
+      "end_tick": 74880
+    },
+    {
+      "word_index": 3,
+      "word": "peace.",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "peace",
+      "punctuation": ".",
+      "syllabic": "single",
+      "id": "v2l6s06",
+      "verse": 2,
+      "line": 6,
+      "start_tick": 74880,
+      "end_tick": 77520
+    },
+    {
+      "word_index": 0,
+      "word": "Silent",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "Si",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l1s01",
+      "verse": 3,
+      "line": 1,
+      "start_tick": 80640,
+      "end_tick": 81600
+    },
+    {
+      "word_index": 0,
+      "word": "Silent",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "lent",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v3l1s02",
+      "verse": 3,
+      "line": 1,
+      "start_tick": 81600,
+      "end_tick": 82080
+    },
+    {
+      "word_index": 1,
+      "word": "night,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "night",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v3l1s03",
+      "verse": 3,
+      "line": 1,
+      "start_tick": 82080,
+      "end_tick": 83520
+    },
+    {
+      "word_index": 2,
+      "word": "server",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "ser",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l1s04",
+      "verse": 3,
+      "line": 1,
+      "start_tick": 83520,
+      "end_tick": 84480
+    },
+    {
+      "word_index": 2,
+      "word": "server",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ver",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v3l1s05",
+      "verse": 3,
+      "line": 1,
+      "start_tick": 84480,
+      "end_tick": 84960
+    },
+    {
+      "word_index": 3,
+      "word": "bright,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "bright",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v3l1s06",
+      "verse": 3,
+      "line": 1,
+      "start_tick": 84960,
+      "end_tick": 86280
+    },
+    {
+      "word_index": 0,
+      "word": "Dreams",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Dreams",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l2s01",
+      "verse": 3,
+      "line": 2,
+      "start_tick": 86400,
+      "end_tick": 87360
+    },
+    {
+      "word_index": 1,
+      "word": "take",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "take",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l2s02",
+      "verse": 3,
+      "line": 2,
+      "start_tick": 87360,
+      "end_tick": 87840
+    },
+    {
+      "word_index": 2,
+      "word": "wing,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "wing",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v3l2s03",
+      "verse": 3,
+      "line": 2,
+      "start_tick": 87840,
+      "end_tick": 89280
+    },
+    {
+      "word_index": 3,
+      "word": "hearts",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "hearts",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l2s04",
+      "verse": 3,
+      "line": 2,
+      "start_tick": 89280,
+      "end_tick": 90240
+    },
+    {
+      "word_index": 4,
+      "word": "unite.",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "u",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l2s05",
+      "verse": 3,
+      "line": 2,
+      "start_tick": 90240,
+      "end_tick": 90720
+    },
+    {
+      "word_index": 4,
+      "word": "unite.",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "nite",
+      "punctuation": ".",
+      "syllabic": "end",
+      "id": "v3l2s06",
+      "verse": 3,
+      "line": 2,
+      "start_tick": 90720,
+      "end_tick": 91920
+    },
+    {
+      "word_index": 0,
+      "word": "Far",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Far",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s01",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 92160,
+      "end_tick": 93120
+    },
+    {
+      "word_index": 1,
+      "word": "from",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "from",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s02",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 93120,
+      "end_tick": 93360
+    },
+    {
+      "word_index": 2,
+      "word": "the",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "the",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s03",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 93360,
+      "end_tick": 93600
+    },
+    {
+      "word_index": 3,
+      "word": "glow",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "glow",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s04",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 93600,
+      "end_tick": 94560
+    },
+    {
+      "word_index": 4,
+      "word": "of",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "of",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s05",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 94560,
+      "end_tick": 95040
+    },
+    {
+      "word_index": 5,
+      "word": "screens",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "screens",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s06",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 95040,
+      "end_tick": 95760
+    },
+    {
+      "word_index": 6,
+      "word": "and",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "and",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l3s07",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 95760,
+      "end_tick": 96000
+    },
+    {
+      "word_index": 7,
+      "word": "chrome,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "chrome",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v3l3s08",
+      "verse": 3,
+      "line": 3,
+      "start_tick": 96000,
+      "end_tick": 97800
+    },
+    {
+      "word_index": 0,
+      "word": "May",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "May",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l4s01",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 97920,
+      "end_tick": 98640
+    },
+    {
+      "word_index": 1,
+      "word": "every",
+      "syllable_index": 0,
+      "syllable_count": 3,
+      "text": "ev",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l4s02",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 98640,
+      "end_tick": 99360
+    },
+    {
+      "word_index": 1,
+      "word": "every",
+      "syllable_index": 1,
+      "syllable_count": 3,
+      "text": "er",
+      "punctuation": "",
+      "syllabic": "middle",
+      "id": "v3l4s03",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 99360,
+      "end_tick": 99600
+    },
+    {
+      "word_index": 1,
+      "word": "every",
+      "syllable_index": 2,
+      "syllable_count": 3,
+      "text": "y",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v3l4s04",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 99600,
+      "end_tick": 99840
+    },
+    {
+      "word_index": 2,
+      "word": "signal",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "sig",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l4s05",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 99840,
+      "end_tick": 100800
+    },
+    {
+      "word_index": 2,
+      "word": "signal",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "nal",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v3l4s06",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 100800,
+      "end_tick": 101040
+    },
+    {
+      "word_index": 3,
+      "word": "find",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "find",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l4s07",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 101040,
+      "end_tick": 101520
+    },
+    {
+      "word_index": 4,
+      "word": "its",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "its",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l4s08",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 101520,
+      "end_tick": 101760
+    },
+    {
+      "word_index": 5,
+      "word": "way",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "way",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l4s09",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 101760,
+      "end_tick": 102240
+    },
+    {
+      "word_index": 6,
+      "word": "home,",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "home",
+      "punctuation": ",",
+      "syllabic": "single",
+      "id": "v3l4s10",
+      "verse": 3,
+      "line": 4,
+      "start_tick": 102240,
+      "end_tick": 103440
+    },
+    {
+      "word_index": 0,
+      "word": "Rest",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Rest",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l5s01",
+      "verse": 3,
+      "line": 5,
+      "start_tick": 103680,
+      "end_tick": 104640
+    },
+    {
+      "word_index": 1,
+      "word": "till",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "till",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l5s02",
+      "verse": 3,
+      "line": 5,
+      "start_tick": 104640,
+      "end_tick": 105120
+    },
+    {
+      "word_index": 2,
+      "word": "morning",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "morn",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l5s03",
+      "verse": 3,
+      "line": 5,
+      "start_tick": 105120,
+      "end_tick": 105840
+    },
+    {
+      "word_index": 2,
+      "word": "morning",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ing",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v3l5s04",
+      "verse": 3,
+      "line": 5,
+      "start_tick": 105840,
+      "end_tick": 106080
+    },
+    {
+      "word_index": 3,
+      "word": "returns,",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "re",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l5s05",
+      "verse": 3,
+      "line": 5,
+      "start_tick": 106080,
+      "end_tick": 106560
+    },
+    {
+      "word_index": 3,
+      "word": "returns,",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "turns",
+      "punctuation": ",",
+      "syllabic": "end",
+      "id": "v3l5s06",
+      "verse": 3,
+      "line": 5,
+      "start_tick": 106560,
+      "end_tick": 109320
+    },
+    {
+      "word_index": 0,
+      "word": "Rest",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "Rest",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l6s01",
+      "verse": 3,
+      "line": 6,
+      "start_tick": 109440,
+      "end_tick": 110400
+    },
+    {
+      "word_index": 1,
+      "word": "till",
+      "syllable_index": 0,
+      "syllable_count": 1,
+      "text": "till",
+      "punctuation": "",
+      "syllabic": "single",
+      "id": "v3l6s02",
+      "verse": 3,
+      "line": 6,
+      "start_tick": 110400,
+      "end_tick": 110880
+    },
+    {
+      "word_index": 2,
+      "word": "morning",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "morn",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l6s03",
+      "verse": 3,
+      "line": 6,
+      "start_tick": 110880,
+      "end_tick": 111600
+    },
+    {
+      "word_index": 2,
+      "word": "morning",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "ing",
+      "punctuation": "",
+      "syllabic": "end",
+      "id": "v3l6s04",
+      "verse": 3,
+      "line": 6,
+      "start_tick": 111600,
+      "end_tick": 111840
+    },
+    {
+      "word_index": 3,
+      "word": "returns.",
+      "syllable_index": 0,
+      "syllable_count": 2,
+      "text": "re",
+      "punctuation": "",
+      "syllabic": "begin",
+      "id": "v3l6s05",
+      "verse": 3,
+      "line": 6,
+      "start_tick": 111840,
+      "end_tick": 112320
+    },
+    {
+      "word_index": 3,
+      "word": "returns.",
+      "syllable_index": 1,
+      "syllable_count": 2,
+      "text": "turns",
+      "punctuation": ".",
+      "syllabic": "end",
+      "id": "v3l6s06",
+      "verse": 3,
+      "line": 6,
+      "start_tick": 112320,
+      "end_tick": 115200
+    }
+  ],
+  "lines": [
+    {
+      "verse": 1,
+      "line": 1,
+      "text": "Silent night, server bright,",
+      "start_tick": 5760,
+      "end_tick": 11520,
+      "breath_ticks": 120,
+      "syllable_count": 6
+    },
+    {
+      "verse": 1,
+      "line": 2,
+      "text": "All is calm, logs sleep tight.",
+      "start_tick": 11520,
+      "end_tick": 17280,
+      "breath_ticks": 240,
+      "syllable_count": 6
+    },
+    {
+      "verse": 1,
+      "line": 3,
+      "text": "Round yon server, circuits aglow,",
+      "start_tick": 17280,
+      "end_tick": 23040,
+      "breath_ticks": 120,
+      "syllable_count": 8
+    },
+    {
+      "verse": 1,
+      "line": 4,
+      "text": "Gentle currents in harmony flow,",
+      "start_tick": 23040,
+      "end_tick": 28800,
+      "breath_ticks": 240,
+      "syllable_count": 9
+    },
+    {
+      "verse": 1,
+      "line": 5,
+      "text": "Sleep in digital peace,",
+      "start_tick": 28800,
+      "end_tick": 34560,
+      "breath_ticks": 120,
+      "syllable_count": 6
+    },
+    {
+      "verse": 1,
+      "line": 6,
+      "text": "Sleep in digital peace.",
+      "start_tick": 34560,
+      "end_tick": 40320,
+      "breath_ticks": 240,
+      "syllable_count": 6
+    },
+    {
+      "verse": 2,
+      "line": 1,
+      "text": "Silent night, server bright,",
+      "start_tick": 43200,
+      "end_tick": 48960,
+      "breath_ticks": 120,
+      "syllable_count": 6
+    },
+    {
+      "verse": 2,
+      "line": 2,
+      "text": "Fans hum low, stars shine white.",
+      "start_tick": 48960,
+      "end_tick": 54720,
+      "breath_ticks": 240,
+      "syllable_count": 6
+    },
+    {
+      "verse": 2,
+      "line": 3,
+      "text": "Over rooftops, through winter skies,",
+      "start_tick": 54720,
+      "end_tick": 60480,
+      "breath_ticks": 120,
+      "syllable_count": 8
+    },
+    {
+      "verse": 2,
+      "line": 4,
+      "text": "Voices of code in harmony rise,",
+      "start_tick": 60480,
+      "end_tick": 66240,
+      "breath_ticks": 240,
+      "syllable_count": 9
+    },
+    {
+      "verse": 2,
+      "line": 5,
+      "text": "Sing in digital peace,",
+      "start_tick": 66240,
+      "end_tick": 72000,
+      "breath_ticks": 120,
+      "syllable_count": 6
+    },
+    {
+      "verse": 2,
+      "line": 6,
+      "text": "Sing in digital peace.",
+      "start_tick": 72000,
+      "end_tick": 77760,
+      "breath_ticks": 240,
+      "syllable_count": 6
+    },
+    {
+      "verse": 3,
+      "line": 1,
+      "text": "Silent night, server bright,",
+      "start_tick": 80640,
+      "end_tick": 86400,
+      "breath_ticks": 120,
+      "syllable_count": 6
+    },
+    {
+      "verse": 3,
+      "line": 2,
+      "text": "Dreams take wing, hearts unite.",
+      "start_tick": 86400,
+      "end_tick": 92160,
+      "breath_ticks": 240,
+      "syllable_count": 6
+    },
+    {
+      "verse": 3,
+      "line": 3,
+      "text": "Far from the glow of screens and chrome,",
+      "start_tick": 92160,
+      "end_tick": 97920,
+      "breath_ticks": 120,
+      "syllable_count": 8
+    },
+    {
+      "verse": 3,
+      "line": 4,
+      "text": "May every signal find its way home,",
+      "start_tick": 97920,
+      "end_tick": 103680,
+      "breath_ticks": 240,
+      "syllable_count": 10
+    },
+    {
+      "verse": 3,
+      "line": 5,
+      "text": "Rest till morning returns,",
+      "start_tick": 103680,
+      "end_tick": 109440,
+      "breath_ticks": 120,
+      "syllable_count": 6
+    },
+    {
+      "verse": 3,
+      "line": 6,
+      "text": "Rest till morning returns.",
+      "start_tick": 109440,
+      "end_tick": 115200,
+      "breath_ticks": 0,
+      "syllable_count": 6
+    }
+  ],
+  "harmonic_slots": [
+    {
+      "verse": 1,
+      "harmonic_region": 0,
+      "start_tick": 5760,
+      "end_tick": 6480,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 0,
+      "start_tick": 6480,
+      "end_tick": 6720,
+      "chord": "I",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 0,
+      "start_tick": 6720,
+      "end_tick": 7200,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 1,
+      "start_tick": 7200,
+      "end_tick": 8640,
+      "chord": "I",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 2,
+      "start_tick": 8640,
+      "end_tick": 9360,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 2,
+      "start_tick": 9360,
+      "end_tick": 9600,
+      "chord": "I",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 2,
+      "start_tick": 9600,
+      "end_tick": 10080,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 3,
+      "start_tick": 10080,
+      "end_tick": 11520,
+      "chord": "I",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 4,
+      "start_tick": 11520,
+      "end_tick": 12480,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 4,
+      "start_tick": 12480,
+      "end_tick": 12960,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 5,
+      "start_tick": 12960,
+      "end_tick": 14400,
+      "chord": "V",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 6,
+      "start_tick": 14400,
+      "end_tick": 15360,
+      "chord": "I",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 6,
+      "start_tick": 15360,
+      "end_tick": 15840,
+      "chord": "I",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 7,
+      "start_tick": 15840,
+      "end_tick": 17280,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 8,
+      "start_tick": 17280,
+      "end_tick": 18240,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 8,
+      "start_tick": 18240,
+      "end_tick": 18720,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 9,
+      "start_tick": 18720,
+      "end_tick": 19440,
+      "chord": "IV",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 9,
+      "start_tick": 19440,
+      "end_tick": 19680,
+      "chord": "IV",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 9,
+      "start_tick": 19680,
+      "end_tick": 20160,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 10,
+      "start_tick": 20160,
+      "end_tick": 20880,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 10,
+      "start_tick": 20880,
+      "end_tick": 21120,
+      "chord": "I",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 10,
+      "start_tick": 21120,
+      "end_tick": 21600,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 11,
+      "start_tick": 21600,
+      "end_tick": 23040,
+      "chord": "I",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 12,
+      "start_tick": 23040,
+      "end_tick": 24000,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 12,
+      "start_tick": 24000,
+      "end_tick": 24480,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 13,
+      "start_tick": 24480,
+      "end_tick": 25200,
+      "chord": "IV",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 13,
+      "start_tick": 25200,
+      "end_tick": 25440,
+      "chord": "IV",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 13,
+      "start_tick": 25440,
+      "end_tick": 25920,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 14,
+      "start_tick": 25920,
+      "end_tick": 26640,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 14,
+      "start_tick": 26640,
+      "end_tick": 26880,
+      "chord": "I",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 14,
+      "start_tick": 26880,
+      "end_tick": 27360,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 15,
+      "start_tick": 27360,
+      "end_tick": 28800,
+      "chord": "I",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 16,
+      "start_tick": 28800,
+      "end_tick": 29760,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 16,
+      "start_tick": 29760,
+      "end_tick": 30240,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 17,
+      "start_tick": 30240,
+      "end_tick": 30960,
+      "chord": "V7",
+      "top_notes": [
+        77
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        67,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 17,
+      "start_tick": 30960,
+      "end_tick": 31200,
+      "chord": "V7",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 17,
+      "start_tick": 31200,
+      "end_tick": 31680,
+      "chord": "V7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 18,
+      "start_tick": 31680,
+      "end_tick": 33120,
+      "chord": "I",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 19,
+      "start_tick": 33120,
+      "end_tick": 34560,
+      "chord": "I",
+      "top_notes": [
+        76
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 20,
+      "start_tick": 34560,
+      "end_tick": 35280,
+      "chord": "I64",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 20,
+      "start_tick": 35280,
+      "end_tick": 35520,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 20,
+      "start_tick": 35520,
+      "end_tick": 36000,
+      "chord": "I64",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 21,
+      "start_tick": 36000,
+      "end_tick": 36720,
+      "chord": "V7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 21,
+      "start_tick": 36720,
+      "end_tick": 36960,
+      "chord": "V7",
+      "top_notes": [
+        65
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 21,
+      "start_tick": 36960,
+      "end_tick": 37440,
+      "chord": "V7",
+      "top_notes": [
+        62
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 22,
+      "start_tick": 37440,
+      "end_tick": 38880,
+      "chord": "I",
+      "top_notes": [
+        60
+      ],
+      "final_hold": true,
+      "hold_previous": false,
+      "lower_midi": [
+        55,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 1,
+      "harmonic_region": 23,
+      "start_tick": 38880,
+      "end_tick": 40320,
+      "chord": "I",
+      "top_notes": [
+        60
+      ],
+      "final_hold": true,
+      "hold_previous": true,
+      "lower_midi": [
+        55,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 0,
+      "start_tick": 43200,
+      "end_tick": 43920,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 0,
+      "start_tick": 43920,
+      "end_tick": 44160,
+      "chord": "I",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 0,
+      "start_tick": 44160,
+      "end_tick": 44640,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 1,
+      "start_tick": 44640,
+      "end_tick": 46080,
+      "chord": "I",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 2,
+      "start_tick": 46080,
+      "end_tick": 46800,
+      "chord": "vi7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 2,
+      "start_tick": 46800,
+      "end_tick": 47040,
+      "chord": "vi7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 2,
+      "start_tick": 47040,
+      "end_tick": 47520,
+      "chord": "vi7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 3,
+      "start_tick": 47520,
+      "end_tick": 48960,
+      "chord": "vi7",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 4,
+      "start_tick": 48960,
+      "end_tick": 49920,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 4,
+      "start_tick": 49920,
+      "end_tick": 50400,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 5,
+      "start_tick": 50400,
+      "end_tick": 51840,
+      "chord": "V",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 6,
+      "start_tick": 51840,
+      "end_tick": 52800,
+      "chord": "I6",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 6,
+      "start_tick": 52800,
+      "end_tick": 53280,
+      "chord": "I6",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 7,
+      "start_tick": 53280,
+      "end_tick": 54720,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        60,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 8,
+      "start_tick": 54720,
+      "end_tick": 55680,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        60,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 8,
+      "start_tick": 55680,
+      "end_tick": 56160,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        60,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 9,
+      "start_tick": 56160,
+      "end_tick": 56880,
+      "chord": "IV",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 9,
+      "start_tick": 56880,
+      "end_tick": 57120,
+      "chord": "IV",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 9,
+      "start_tick": 57120,
+      "end_tick": 57600,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 10,
+      "start_tick": 57600,
+      "end_tick": 57840,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 10,
+      "start_tick": 57840,
+      "end_tick": 58560,
+      "chord": "I64",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 10,
+      "start_tick": 58560,
+      "end_tick": 59040,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 11,
+      "start_tick": 59040,
+      "end_tick": 60480,
+      "chord": "vi7",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 12,
+      "start_tick": 60480,
+      "end_tick": 61440,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        60,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 12,
+      "start_tick": 61440,
+      "end_tick": 61920,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        60,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 13,
+      "start_tick": 61920,
+      "end_tick": 62160,
+      "chord": "ii7",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 13,
+      "start_tick": 62160,
+      "end_tick": 62880,
+      "chord": "ii7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        53,
+        50
+      ],
+      "realized_bass": "D3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 13,
+      "start_tick": 62880,
+      "end_tick": 63360,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        53,
+        50
+      ],
+      "realized_bass": "D3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 14,
+      "start_tick": 63360,
+      "end_tick": 64080,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 14,
+      "start_tick": 64080,
+      "end_tick": 64320,
+      "chord": "I64",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 14,
+      "start_tick": 64320,
+      "end_tick": 64800,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 15,
+      "start_tick": 64800,
+      "end_tick": 66240,
+      "chord": "I6",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 16,
+      "start_tick": 66240,
+      "end_tick": 67200,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 16,
+      "start_tick": 67200,
+      "end_tick": 67680,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 17,
+      "start_tick": 67680,
+      "end_tick": 68400,
+      "chord": "V7",
+      "top_notes": [
+        77
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        67,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 17,
+      "start_tick": 68400,
+      "end_tick": 68640,
+      "chord": "V7",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 17,
+      "start_tick": 68640,
+      "end_tick": 69120,
+      "chord": "V7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 18,
+      "start_tick": 69120,
+      "end_tick": 70560,
+      "chord": "vi7",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 19,
+      "start_tick": 70560,
+      "end_tick": 72000,
+      "chord": "I6",
+      "top_notes": [
+        76
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        60,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 20,
+      "start_tick": 72000,
+      "end_tick": 72720,
+      "chord": "I64",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 20,
+      "start_tick": 72720,
+      "end_tick": 72960,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 20,
+      "start_tick": 72960,
+      "end_tick": 73440,
+      "chord": "I64",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 21,
+      "start_tick": 73440,
+      "end_tick": 74160,
+      "chord": "V7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 21,
+      "start_tick": 74160,
+      "end_tick": 74400,
+      "chord": "V7",
+      "top_notes": [
+        65
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 21,
+      "start_tick": 74400,
+      "end_tick": 74880,
+      "chord": "V7",
+      "top_notes": [
+        62
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 22,
+      "start_tick": 74880,
+      "end_tick": 76320,
+      "chord": "I",
+      "top_notes": [
+        60
+      ],
+      "final_hold": true,
+      "hold_previous": false,
+      "lower_midi": [
+        55,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 2,
+      "harmonic_region": 23,
+      "start_tick": 76320,
+      "end_tick": 77760,
+      "chord": "I",
+      "top_notes": [
+        60
+      ],
+      "final_hold": true,
+      "hold_previous": true,
+      "lower_midi": [
+        55,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 0,
+      "start_tick": 80640,
+      "end_tick": 81360,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 0,
+      "start_tick": 81360,
+      "end_tick": 81600,
+      "chord": "I",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 0,
+      "start_tick": 81600,
+      "end_tick": 82080,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 1,
+      "start_tick": 82080,
+      "end_tick": 83520,
+      "chord": "I6",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 2,
+      "start_tick": 83520,
+      "end_tick": 84240,
+      "chord": "vi7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 2,
+      "start_tick": 84240,
+      "end_tick": 84480,
+      "chord": "vi7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 2,
+      "start_tick": 84480,
+      "end_tick": 84960,
+      "chord": "vi7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 3,
+      "start_tick": 84960,
+      "end_tick": 86400,
+      "chord": "vi7",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 4,
+      "start_tick": 86400,
+      "end_tick": 87360,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 4,
+      "start_tick": 87360,
+      "end_tick": 87840,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 5,
+      "start_tick": 87840,
+      "end_tick": 89280,
+      "chord": "V7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 6,
+      "start_tick": 89280,
+      "end_tick": 90240,
+      "chord": "I6",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 6,
+      "start_tick": 90240,
+      "end_tick": 90720,
+      "chord": "I6",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 7,
+      "start_tick": 90720,
+      "end_tick": 92160,
+      "chord": "I",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 8,
+      "start_tick": 92160,
+      "end_tick": 93120,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 8,
+      "start_tick": 93120,
+      "end_tick": 93360,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 8,
+      "start_tick": 93360,
+      "end_tick": 93600,
+      "chord": "IV",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 9,
+      "start_tick": 93600,
+      "end_tick": 94320,
+      "chord": "IVmaj7",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 9,
+      "start_tick": 94320,
+      "end_tick": 94560,
+      "chord": "IVmaj7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 9,
+      "start_tick": 94560,
+      "end_tick": 95040,
+      "chord": "IVmaj7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 10,
+      "start_tick": 95040,
+      "end_tick": 95760,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 10,
+      "start_tick": 95760,
+      "end_tick": 96000,
+      "chord": "I64",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 10,
+      "start_tick": 96000,
+      "end_tick": 96480,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 11,
+      "start_tick": 96480,
+      "end_tick": 97920,
+      "chord": "vi7",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        45
+      ],
+      "realized_bass": "A2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 12,
+      "start_tick": 97920,
+      "end_tick": 98640,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        60,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 12,
+      "start_tick": 98640,
+      "end_tick": 99360,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        60,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 13,
+      "start_tick": 99360,
+      "end_tick": 99600,
+      "chord": "ii7",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        57,
+        53
+      ],
+      "realized_bass": "F3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 13,
+      "start_tick": 99600,
+      "end_tick": 99840,
+      "chord": "ii7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        53,
+        50
+      ],
+      "realized_bass": "D3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 13,
+      "start_tick": 99840,
+      "end_tick": 100800,
+      "chord": "ii7",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        53,
+        50
+      ],
+      "realized_bass": "D3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 14,
+      "start_tick": 100800,
+      "end_tick": 101040,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 14,
+      "start_tick": 101040,
+      "end_tick": 101520,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 14,
+      "start_tick": 101520,
+      "end_tick": 101760,
+      "chord": "I64",
+      "top_notes": [
+        69
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 14,
+      "start_tick": 101760,
+      "end_tick": 102240,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 15,
+      "start_tick": 102240,
+      "end_tick": 103680,
+      "chord": "I6",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        55,
+        52
+      ],
+      "realized_bass": "E3",
+      "inversion": 1
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 16,
+      "start_tick": 103680,
+      "end_tick": 104640,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        55
+      ],
+      "realized_bass": "G3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 16,
+      "start_tick": 104640,
+      "end_tick": 105120,
+      "chord": "V",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        62,
+        59,
+        55
+      ],
+      "realized_bass": "G3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 17,
+      "start_tick": 105120,
+      "end_tick": 105840,
+      "chord": "V7",
+      "top_notes": [
+        77
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        67,
+        59,
+        55
+      ],
+      "realized_bass": "G3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 17,
+      "start_tick": 105840,
+      "end_tick": 106080,
+      "chord": "V7",
+      "top_notes": [
+        74
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        59,
+        55
+      ],
+      "realized_bass": "G3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 17,
+      "start_tick": 106080,
+      "end_tick": 106560,
+      "chord": "V7",
+      "top_notes": [
+        71
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        65,
+        59,
+        55
+      ],
+      "realized_bass": "G3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 18,
+      "start_tick": 106560,
+      "end_tick": 108000,
+      "chord": "I",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 19,
+      "start_tick": 108000,
+      "end_tick": 109440,
+      "chord": "Imaj7",
+      "top_notes": [
+        76
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        59,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 20,
+      "start_tick": 109440,
+      "end_tick": 110160,
+      "chord": "I64",
+      "top_notes": [
+        72
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        64,
+        55,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 20,
+      "start_tick": 110160,
+      "end_tick": 110400,
+      "chord": "I64",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 20,
+      "start_tick": 110400,
+      "end_tick": 110880,
+      "chord": "I64",
+      "top_notes": [
+        64
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        60,
+        52,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 2
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 21,
+      "start_tick": 110880,
+      "end_tick": 111600,
+      "chord": "V7",
+      "top_notes": [
+        67
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 21,
+      "start_tick": 111600,
+      "end_tick": 111840,
+      "chord": "V7",
+      "top_notes": [
+        65
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 21,
+      "start_tick": 111840,
+      "end_tick": 112320,
+      "chord": "V7",
+      "top_notes": [
+        62
+      ],
+      "final_hold": false,
+      "hold_previous": false,
+      "lower_midi": [
+        59,
+        53,
+        43
+      ],
+      "realized_bass": "G2",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 22,
+      "start_tick": 112320,
+      "end_tick": 113760,
+      "chord": "I",
+      "top_notes": [
+        60
+      ],
+      "final_hold": true,
+      "hold_previous": false,
+      "lower_midi": [
+        55,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    },
+    {
+      "verse": 3,
+      "harmonic_region": 23,
+      "start_tick": 113760,
+      "end_tick": 115200,
+      "chord": "I",
+      "top_notes": [
+        60
+      ],
+      "final_hold": true,
+      "hold_previous": true,
+      "lower_midi": [
+        55,
+        52,
+        48
+      ],
+      "realized_bass": "C3",
+      "inversion": 0
+    }
+  ],
+  "voicing_search_cost": 2015.3999999999999,
+  "adaptations": [
+    "Verse II line 3: redistribute through/win to a short through and longer WIN, preserving note order.",
+    "Verse II line 4: shorten of and lengthen code, preserving pitches and the 6/8 bar.",
+    "Verse III line 3: split the repeated A into from/the; give glow and chrome explicit melismas.",
+    "Verse III line 4: sing every as EV-er-y (three syllables); rebalance May/every/signal and split G for nal/find. No lyric word is removed.",
+    "All phrase codas end before the shared breath rests; syllable end indices include consonants and releases."
+  ],
+  "traditional_melody_sources": [
+    "https://hymnary.org/media/fetch/100431",
+    "https://www.mail-archive.com/mutex%40mail2.gmd.de/msg00436.html"
+  ],
+  "parts": {
+    "Veritas": "Veritas.json",
+    "Thiri": "Thiri.json",
+    "Pilot": "Pilot.json",
+    "Chatling": "Chatling.json"
+  }
+}

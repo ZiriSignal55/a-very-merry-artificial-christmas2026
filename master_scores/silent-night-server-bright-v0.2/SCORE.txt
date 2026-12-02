@@ -1,0 +1,195 @@
+SILENT NIGHT, SERVER BRIGHT — SATB v0.2 DRAFT
+
+C major | 6/8 | dotted quarter = 30; final bar = 20 | 48 kHz PCM24 mono stems proposed
+2 bars / 8 seconds count-in; one silent 6/8 bar between verses; 2 seconds common ring-out.
+Total: 7872000 frames / 164.000 seconds. Not approved for final recording.
+Ranges below are proposed, not confirmed by the independent vocalists.
+
+Ziri (Soprano): C4–F5
+Thiri (Contralto): G3–G4
+Pilot (Tenor): E3–C4
+Chatling (Baritone): G2–G3
+
+VERSE 1 LINE 1: Silent night, server bright,
+Frames 384000..768000; 6 syllables; breath 120 ticks.
+  Si        [ 384000.. 448000) | Ziri: G4 A4 | Thiri: E4~ E4 | Pilot: G3~ G3 | Chatling: C3~ C3
+  lent      [ 448000.. 480000) | Ziri: G4 | Thiri: E4 | Pilot: G3 | Chatling: C3
+  night     [ 480000.. 576000) | Ziri: E4 | Thiri: C4 | Pilot: G3 | Chatling: C3
+  ser       [ 576000.. 640000) | Ziri: G4 A4 | Thiri: E4~ E4 | Pilot: G3~ G3 | Chatling: C3~ C3
+  ver       [ 640000.. 672000) | Ziri: G4 | Thiri: E4 | Pilot: G3 | Chatling: C3
+  bright    [ 672000.. 760000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: C3~ C3
+
+VERSE 1 LINE 2: All is calm, logs sleep tight.
+Frames 768000..1152000; 6 syllables; breath 240 ticks.
+  All       [ 768000.. 832000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  is        [ 832000.. 864000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  calm      [ 864000.. 960000) | Ziri: B4 | Thiri: D4 | Pilot: G3 | Chatling: G2
+  logs      [ 960000..1024000) | Ziri: C5 | Thiri: E4 | Pilot: G3 | Chatling: C3
+  sleep     [1024000..1056000) | Ziri: C5 | Thiri: E4 | Pilot: G3 | Chatling: C3
+  tight     [1056000..1136000) | Ziri: G4~ G4 | Thiri: C4~ C4 | Pilot: E3~ E3 | Chatling: C3~ C3
+
+VERSE 1 LINE 3: Round yon server, circuits aglow,
+Frames 1152000..1536000; 8 syllables; breath 120 ticks.
+  Round     [1152000..1216000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  yon       [1216000..1248000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  ser       [1248000..1312000) | Ziri: C5 B4 | Thiri: C4~ C4 | Pilot: A3~ A3 | Chatling: F3~ F3
+  ver       [1312000..1344000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  cir       [1344000..1392000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  cuits     [1392000..1408000) | Ziri: A4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  a         [1408000..1440000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  glow      [1440000..1528000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: C3~ C3
+
+VERSE 1 LINE 4: Gentle currents in harmony flow,
+Frames 1536000..1920000; 9 syllables; breath 240 ticks.
+  Gen       [1536000..1600000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  tle       [1600000..1632000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  cur       [1632000..1680000) | Ziri: C5 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  rents     [1680000..1696000) | Ziri: B4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  in        [1696000..1728000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  har       [1728000..1776000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  mo        [1776000..1792000) | Ziri: A4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  ny        [1792000..1824000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  flow      [1824000..1904000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: C3~ C3
+
+VERSE 1 LINE 5: Sleep in digital peace,
+Frames 1920000..2304000; 6 syllables; breath 120 ticks.
+  Sleep     [1920000..1984000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  in        [1984000..2016000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  di        [2016000..2064000) | Ziri: F5 | Thiri: G4 | Pilot: B3 | Chatling: G2
+  gi        [2064000..2080000) | Ziri: D5 | Thiri: F4 | Pilot: B3 | Chatling: G2
+  tal       [2080000..2112000) | Ziri: B4 | Thiri: F4 | Pilot: G3 | Chatling: G2
+  peace     [2112000..2296000) | Ziri: C5 E5~ E5 | Thiri: E4~ E4~ E4 | Pilot: G3~ G3~ G3 | Chatling: C3~ C3~ C3
+
+VERSE 1 LINE 6: Sleep in digital peace.
+Frames 2304000..2688000; 6 syllables; breath 240 ticks.
+  Sleep     [2304000..2368000) | Ziri: C5 G4 | Thiri: E4 C4 | Pilot: G3 E3 | Chatling: G2~ G2
+  in        [2368000..2400000) | Ziri: E4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  di        [2400000..2448000) | Ziri: G4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  gi        [2448000..2464000) | Ziri: F4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  tal       [2464000..2496000) | Ziri: D4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  peace     [2496000..2672000) | Ziri: C4~ C4 | Thiri: G3~ G3~ G3 | Pilot: E3~ E3~ E3 | Chatling: C3~ C3~ C3
+
+VERSE 2 LINE 1: Silent night, server bright,
+Frames 2880000..3264000; 6 syllables; breath 120 ticks.
+  Si        [2880000..2944000) | Ziri: G4 A4 | Thiri: C4~ C4 | Pilot: E3~ E3 | Chatling: C3~ C3
+  lent      [2944000..2976000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  night     [2976000..3072000) | Ziri: E4 | Thiri: C4 | Pilot: G3 | Chatling: C3
+  ser       [3072000..3136000) | Ziri: G4 A4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: A2~ A2
+  ver       [3136000..3168000) | Ziri: G4 | Thiri: C4 | Pilot: G3 | Chatling: A2
+  bright    [3168000..3256000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: A2~ A2
+
+VERSE 2 LINE 2: Fans hum low, stars shine white.
+Frames 3264000..3648000; 6 syllables; breath 240 ticks.
+  Fans      [3264000..3328000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  hum       [3328000..3360000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  low       [3360000..3456000) | Ziri: B4 | Thiri: D4 | Pilot: G3 | Chatling: G2
+  stars     [3456000..3520000) | Ziri: C5 | Thiri: E4 | Pilot: G3 | Chatling: E3
+  shine     [3520000..3552000) | Ziri: C5 | Thiri: E4 | Pilot: G3 | Chatling: E3
+  white     [3552000..3632000) | Ziri: G4~ G4 | Thiri: E4~ E4 | Pilot: C4~ C4 | Chatling: C3~ C3
+
+VERSE 2 LINE 3: Over rooftops, through winter skies,
+Frames 3648000..4032000; 8 syllables; breath 120 ticks.
+  O         [3648000..3712000) | Ziri: A4 | Thiri: D4 | Pilot: C4 | Chatling: F3
+  ver       [3712000..3744000) | Ziri: A4 | Thiri: D4 | Pilot: C4 | Chatling: F3
+  roof      [3744000..3808000) | Ziri: C5 B4 | Thiri: C4~ C4 | Pilot: A3~ A3 | Chatling: F3~ F3
+  tops      [3808000..3840000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  through   [3840000..3856000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  win       [3856000..3904000) | Ziri: A4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  ter       [3904000..3936000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  skies     [3936000..4024000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: A2~ A2
+
+VERSE 2 LINE 4: Voices of code in harmony rise,
+Frames 4032000..4416000; 9 syllables; breath 240 ticks.
+  Voi       [4032000..4096000) | Ziri: A4 | Thiri: D4 | Pilot: C4 | Chatling: F3
+  ces       [4096000..4128000) | Ziri: A4 | Thiri: D4 | Pilot: C4 | Chatling: F3
+  of        [4128000..4144000) | Ziri: C5 | Thiri: D4 | Pilot: A3 | Chatling: F3
+  code      [4144000..4192000) | Ziri: B4 | Thiri: C4 | Pilot: F3 | Chatling: D3
+  in        [4192000..4224000) | Ziri: A4 | Thiri: C4 | Pilot: F3 | Chatling: D3
+  har       [4224000..4272000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  mo        [4272000..4288000) | Ziri: A4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  ny        [4288000..4320000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  rise      [4320000..4400000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: E3~ E3
+
+VERSE 2 LINE 5: Sing in digital peace,
+Frames 4416000..4800000; 6 syllables; breath 120 ticks.
+  Sing      [4416000..4480000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  in        [4480000..4512000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  di        [4512000..4560000) | Ziri: F5 | Thiri: G4 | Pilot: B3 | Chatling: G2
+  gi        [4560000..4576000) | Ziri: D5 | Thiri: F4 | Pilot: B3 | Chatling: G2
+  tal       [4576000..4608000) | Ziri: B4 | Thiri: F4 | Pilot: G3 | Chatling: G2
+  peace     [4608000..4792000) | Ziri: C5 E5~ E5 | Thiri: E4~ E4~ E4 | Pilot: G3 C4~ C4 | Chatling: A2 E3~ E3
+
+VERSE 2 LINE 6: Sing in digital peace.
+Frames 4800000..5184000; 6 syllables; breath 240 ticks.
+  Sing      [4800000..4864000) | Ziri: C5 G4 | Thiri: E4 C4 | Pilot: G3 E3 | Chatling: G2~ G2
+  in        [4864000..4896000) | Ziri: E4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  di        [4896000..4944000) | Ziri: G4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  gi        [4944000..4960000) | Ziri: F4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  tal       [4960000..4992000) | Ziri: D4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  peace     [4992000..5168000) | Ziri: C4~ C4 | Thiri: G3~ G3~ G3 | Pilot: E3~ E3~ E3 | Chatling: C3~ C3~ C3
+
+VERSE 3 LINE 1: Silent night, server bright,
+Frames 5376000..5760000; 6 syllables; breath 120 ticks.
+  Si        [5376000..5440000) | Ziri: G4 A4 | Thiri: C4~ C4 | Pilot: E3~ E3 | Chatling: C3~ C3
+  lent      [5440000..5472000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: C3
+  night     [5472000..5568000) | Ziri: E4 | Thiri: C4 | Pilot: G3 | Chatling: E3
+  ser       [5568000..5632000) | Ziri: G4 A4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: A2~ A2
+  ver       [5632000..5664000) | Ziri: G4 | Thiri: C4 | Pilot: G3 | Chatling: A2
+  bright    [5664000..5752000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: A2~ A2
+
+VERSE 3 LINE 2: Dreams take wing, hearts unite.
+Frames 5760000..6144000; 6 syllables; breath 240 ticks.
+  Dreams    [5760000..5824000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  take      [5824000..5856000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G2
+  wing      [5856000..5952000) | Ziri: B4 | Thiri: F4 | Pilot: G3 | Chatling: G2
+  hearts    [5952000..6016000) | Ziri: C5 | Thiri: E4 | Pilot: G3 | Chatling: E3
+  u         [6016000..6048000) | Ziri: C5 | Thiri: C4 | Pilot: G3 | Chatling: E3
+  nite      [6048000..6128000) | Ziri: G4~ G4 | Thiri: C4~ C4 | Pilot: E3~ E3 | Chatling: C3~ C3
+
+VERSE 3 LINE 3: Far from the glow of screens and chrome,
+Frames 6144000..6528000; 8 syllables; breath 120 ticks.
+  Far       [6144000..6208000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  from      [6208000..6224000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  the       [6224000..6240000) | Ziri: A4 | Thiri: C4 | Pilot: A3 | Chatling: F3
+  glow      [6240000..6304000) | Ziri: C5 B4 | Thiri: E4~ E4 | Pilot: A3~ A3 | Chatling: F3~ F3
+  of        [6304000..6336000) | Ziri: A4 | Thiri: E4 | Pilot: A3 | Chatling: F3
+  screens   [6336000..6384000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  and       [6384000..6400000) | Ziri: A4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  chrome    [6400000..6520000) | Ziri: G4 E4~ E4 | Thiri: C4~ C4~ C4 | Pilot: E3 G3~ G3 | Chatling: G2 A2~ A2
+
+VERSE 3 LINE 4: May every signal find its way home,
+Frames 6528000..6912000; 9 syllables; breath 240 ticks.
+  May       [6528000..6592000) | Ziri: A4 | Thiri: D4 | Pilot: C4 | Chatling: F3
+  ev        [6592000..6624000) | Ziri: A4 C5 | Thiri: D4~ D4 | Pilot: C4 A3 | Chatling: F3~ F3
+  ery       [6624000..6640000) | Ziri: B4 | Thiri: C4 | Pilot: F3 | Chatling: D3
+  sig       [6640000..6720000) | Ziri: A4~ A4 | Thiri: C4~ C4 | Pilot: F3~ F3 | Chatling: D3~ D3
+  nal       [6720000..6736000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  find      [6736000..6768000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  its       [6768000..6784000) | Ziri: A4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  way       [6784000..6816000) | Ziri: G4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  home      [6816000..6896000) | Ziri: E4~ E4 | Thiri: C4~ C4 | Pilot: G3~ G3 | Chatling: E3~ E3
+
+VERSE 3 LINE 5: Rest till morning returns,
+Frames 6912000..7296000; 6 syllables; breath 120 ticks.
+  Rest      [6912000..6976000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G3
+  till      [6976000..7008000) | Ziri: D5 | Thiri: D4 | Pilot: B3 | Chatling: G3
+  morn      [7008000..7056000) | Ziri: F5 | Thiri: G4 | Pilot: B3 | Chatling: G3
+  ing       [7056000..7072000) | Ziri: D5 | Thiri: F4 | Pilot: B3 | Chatling: G3
+  re        [7072000..7104000) | Ziri: B4 | Thiri: F4 | Pilot: B3 | Chatling: G3
+  turns     [7104000..7288000) | Ziri: C5 E5~ E5 | Thiri: E4~ E4~ E4 | Pilot: G3 B3~ B3 | Chatling: C3~ C3~ C3
+
+VERSE 3 LINE 6: Rest till morning returns.
+Frames 7296000..7776000; 6 syllables; breath 0 ticks.
+  Rest      [7296000..7360000) | Ziri: C5 G4 | Thiri: E4 C4 | Pilot: G3 E3 | Chatling: G2~ G2
+  till      [7360000..7392000) | Ziri: E4 | Thiri: C4 | Pilot: E3 | Chatling: G2
+  morn      [7392000..7440000) | Ziri: G4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  ing       [7440000..7456000) | Ziri: F4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  re        [7456000..7488000) | Ziri: D4 | Thiri: B3 | Pilot: F3 | Chatling: G2
+  turns     [7488000..7776000) | Ziri: C4 | Thiri: G3~ G3 | Pilot: E3~ E3 | Chatling: C3~ C3
+
+PHRASING CHOICES
+Verse II line 3: redistribute through/win to a short through and longer WIN, preserving note order.
+Verse II line 4: shorten of and lengthen code, preserving pitches and the 6/8 bar.
+Verse III line 3: split the repeated A into from/the; give glow and chrome explicit melismas.
+Verse III line 4: use natural two-syllable EV-ree for every, consistent with the approved solo reference; give ev an A-C melisma, keep B short on ery, lengthen sig on A, and split G for nal/find. The exact word every is retained.
+All phrase codas end before the shared breath rests; syllable end indices include consonants and releases.

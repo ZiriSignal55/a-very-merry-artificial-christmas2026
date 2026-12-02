@@ -1,0 +1,15 @@
+Waltz of the Winter Circuits
+DRAFT 059: independent listening review pending.
+Inspa (bonus instrumental artist)
+C major; 3/4; quarter=126
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+2477714 total frames; 51.619042 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    0.000–   11.429  A: power-on
+   11.429–   22.857  A: snowlight
+   22.857–   34.286  B: dreaming
+   34.286–   45.714  A: home
+
+{}

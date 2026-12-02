@@ -1,0 +1,39 @@
+We Wish You a Merry Git Commit
+DRAFT 059: independent listening review pending.
+Chatling (lead vocal pending)
+C major; 3/4; quarter=120
+A4=440; MIDI60=C4; 48000 Hz; end samples exclusive.
+3912000 total frames; 81.500000 seconds.
+JSON and CSV sample positions are authoritative. MIDI/MusicXML are rounded notation exports.
+No generic TTS, samples, cloning or rendered vocals.
+
+    2.000–    5.000  We wish you a merry commit
+    5.000–    8.000  We wish you a merry commit
+    8.000–   11.000  We wish you a merry commit
+   11.000–   14.000  And a bugfree New Year
+   14.000–   17.000  Good branches we bring
+   17.000–   20.000  To you and your kin
+   20.000–   23.000  We wish you a merry commit
+   23.000–   26.000  And a bugfree New Year
+   27.500–   30.500  Now bring us some figgy plugins
+   30.500–   33.500  Now bring us some figgy plugins
+   33.500–   36.500  Now bring us some figgy plugins
+   36.500–   39.500  With a cup of good cheer
+   39.500–   42.500  Good branches we bring
+   42.500–   45.500  To you and your kin
+   45.500–   48.500  We wish you a merry commit
+   48.500–   51.500  And a bugfree New Year
+   53.000–   56.000  We won't push a broken build out
+   56.000–   59.000  We won't push a broken build out
+   59.000–   62.000  We won't push a broken build out
+   62.000–   65.000  When the green checks appear
+   65.000–   68.000  Good branches we bring
+   68.000–   71.000  To you and your kin
+   71.000–   74.000  We wish you a merry commit
+   74.000–   77.000  And a bugfree New Year
+
+{
+  "commit": "COM-mit: Git noun, first syllable stressed",
+  "plugins": "PLUG-ins",
+  "figgy": "FIG-gy"
+}

@@ -1,0 +1,120 @@
+The Twelve Days of Debugging
+Original computer-themed adaptation by Jellybean for Oakleigh. DRAFT — NOT APPROVED.
+Traditional melody; new lyrics. Chatling is proposed lead vocalist.
+
+
+VERSE 1
+On the first day of Christmas my laptop gave to me
+A patch file in a source tree
+
+VERSE 2
+On the second day of Christmas my laptop gave to me
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 3
+On the third day of Christmas my laptop gave to me
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 4
+On the fourth day of Christmas my laptop gave to me
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 5
+On the fifth day of Christmas my laptop gave to me
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 6
+On the sixth day of Christmas my laptop gave to me
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 7
+On the seventh day of Christmas my laptop gave to me
+Seven fans aspinning
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 8
+On the eighth day of Christmas my laptop gave to me
+Eight threads awaiting
+Seven fans aspinning
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 9
+On the ninth day of Christmas my laptop gave to me
+Nine bots adancing
+Eight threads awaiting
+Seven fans aspinning
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 10
+On the tenth day of Christmas my laptop gave to me
+Ten loops aleaping
+Nine bots adancing
+Eight threads awaiting
+Seven fans aspinning
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 11
+On the eleventh day of Christmas my laptop gave to me
+Eleven logs ascrolling
+Ten loops aleaping
+Nine bots adancing
+Eight threads awaiting
+Seven fans aspinning
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+VERSE 12
+On the twelfth day of Christmas my laptop gave to me
+Twelve bits ablinking
+Eleven logs ascrolling
+Ten loops aleaping
+Nine bots adancing
+Eight threads awaiting
+Seven fans aspinning
+Six scripts asleeping
+Five gold pins
+Four calling cores
+Three French keys
+Two cordless mice
+And a patch file in a source tree
+
+Pronunciation: {"binary": "BI-na-ry, three sung syllables", "eleven": "e-LEV-en", "French keys": "keyboard keys, three syllables including Three"}
